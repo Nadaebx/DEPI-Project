@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "finance.yahoo.com",
+      "title": "Goldman Sachs revisits its gold price target after Fed meeting",
+      "description": "Gold hit an all-time high near $5,600 an ounce in late January. It's been sliding pretty much nonstop since then, and on June 19 the bank most responsible for hyping that rally finally caught up to where the price actually is.\nGoldman Sachs cut its year-end g…",
+      "url": "https://biztoc.com/x/d2fc4d569efbbc36",
+      "urlToImage": "https://biztoc.com/cdn/d2fc4d569efbbc36_s.webp",
+      "publishedAt": "2026-06-20T20:02:56Z",
+      "content": "Gold hit an all-time high near $5,600 an ounce in late January. It's been sliding pretty much nonstop since then, and on June 19 the bank most responsible for hyping that rally finally caught up to w… [+149 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "thestreet.com",
+      "title": "Goldman Sachs revisits its gold price target after Fed meeting",
+      "description": "Gold hit an all-time high near $5,600 an ounce in late January. It's been sliding pretty much nonstop since then, and on June 19 the bank most responsible for hyping that rally finally caught up to where the price actually is.\nGoldman Sachs cut its year-end g…",
+      "url": "https://biztoc.com/x/31e6182bc2cb5342",
+      "urlToImage": "https://biztoc.com/cdn/31e6182bc2cb5342_s.webp",
+      "publishedAt": "2026-06-20T16:59:35Z",
+      "content": "Gold hit an all-time high near $5,600 an ounce in late January. It's been sliding pretty much nonstop since then, and on June 19 the bank most responsible for hyping that rally finally caught up to w… [+145 chars]"
+    }
+  ]
+}

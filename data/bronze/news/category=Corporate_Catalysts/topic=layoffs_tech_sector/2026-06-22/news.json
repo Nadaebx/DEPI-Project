@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "The New Republic"
+      },
+      "author": "Brian T. O'Connor",
+      "title": "How AI Has Created a Braggy Culture of Layoffs",
+      "description": "Whenever a company makes layoffs, the announcements tend to be corporate-speak at their most sanitized—bloodless at best. The language is heavily vetted for legal and reputational risk to make sure they’re legally ironclad and purposefully anodyne. Or at leas…",
+      "url": "https://newrepublic.com/article/211359/ceos-artificial-intelligence-tech-layoffs",
+      "urlToImage": "https://images.newrepublic.com/810b98e6897ee93fc249f5ea8d48a326672058ff.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+      "publishedAt": "2026-06-19T10:00:00Z",
+      "content": "The tech sector, which is currently flush with investment and capital, is the ultimate example of this taken to the extremes, said Dennis Tourish, a professor of leadership and organization studies a… [+928 chars]"
+    },
+    {
+      "source": {
+        "id": "financial-post",
+        "name": "Financial Post"
+      },
+      "author": "GlobeNewswire",
+      "title": "USW welcomes workers at Permanent Software Group Canada Ltd. in Winnipeg",
+      "description": "WINNIPEG, Manitoba, June 18, 2026 (GLOBE NEWSWIRE) — The United Steelworkers union (USW) is proud to welcome workers at Permanent Software Group Canada Ltd. in Winnipeg, following a successful organizing effort sparked by concerns over job security, recent la…",
+      "url": "https://financialpost.com/globe-newswire/usw-welcomes-workers-at-permanent-software-group-canada-ltd-in-winnipeg",
+      "urlToImage": null,
+      "publishedAt": "2026-06-18T21:56:23Z",
+      "content": "WINNIPEG, Manitoba, June 18, 2026 (GLOBE NEWSWIRE) The United Steelworkers union (USW) is proud to welcome workers at Permanent Software Group Canada Ltd. in Winnipeg, following a successful organizi… [+4899 chars]"
+    }
+  ]
+}

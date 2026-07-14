@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 4,
+  "articles": [
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Reuters",
+      "title": "Taiwan to stage five days of combat readiness drills",
+      "description": "Taiwan's military is commencing a five-day combat readiness drill this week, a significant shift towards realistic war simulations. This move comes as China intensifies its military presence around the island. The exercise aims to enhance rapid transition fro…",
+      "url": "https://economictimes.indiatimes.com/news/defence/taiwan-to-stage-five-days-of-combat-readiness-drills/articleshow/131888285.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-131888303,width-1200,height-630,imgsize-568212,overlay-etdefence/articleshow.jpg",
+      "publishedAt": "2026-06-21T08:54:20Z",
+      "content": "Taipei: Taiwan's military will this week hold a five-day combat readiness drill, the defence ministry said on Sunday, part of modernisation plans to shift the focus of training from set piece events … [+2235 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "How China’s Navy Is Tightening the Noose on Taiwan - WSJ",
+      "description": "How China’s Navy Is Tightening the Noose on TaiwanWSJ Taiwan holding off PRC at sea: officialsTaipei Times Beijing details rare marine survey east of Taiwan after Tokyo-Manila talksSouth China Morning Post Did Japan and the Philippines expand Beijing’s reach …",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=184004582",
+      "urlToImage": null,
+      "publishedAt": "2026-06-20T04:32:48Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "As China looms, Taiwan makes more drones for defense and the US military",
+      "description": "Taiwan's drone spending plans for defense could also boost business overseas.",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=183973628",
+      "urlToImage": null,
+      "publishedAt": "2026-06-18T23:32:09Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Cassie B.",
+      "title": "Beijing accuses Japan of militarism while rapidly expanding its own military",
+      "description": "China accuses Japan of militarization while expanding its own nuclear and hypersonic arsenal. Japan defends its defense buildup as a measured response to Chinese coercion, not militarism. The Taiwan flashpoint escalates: Japan warns a Chinese blockade threate…",
+      "url": "https://www.naturalnews.com/2026-06-17-beijing-accuses-japan-militarism-expanding-military.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/06/Japanese-Flag-Painted-Symbol.jpg",
+      "publishedAt": "2026-06-17T06:00:00Z",
+      "content": "<ul><li>China accuses Japan of militarization while expanding its own nuclear and hypersonic arsenal.</li><li>Japan defends its defense buildup as a measured response to Chinese coercion, not militar… [+4796 chars]"
+    }
+  ]
+}

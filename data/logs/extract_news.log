@@ -1,0 +1,377 @@
+2026-06-22 14:40:04,701 | INFO | === STARTING NewsAPI Extract | Date: 2026-06-22 | From: 2026-06-15 ===
+2026-06-22 14:40:04,701 | INFO |   Fetching [Monetary_Policy] — Federal Reserve rate decision
+2026-06-22 14:40:06,450 | INFO |     Got 20 articles
+2026-06-22 14:40:06,489 | INFO |     Saved articles.parquet (20 rows)
+2026-06-22 14:40:06,789 | INFO |   Fetching [Monetary_Policy] — ECB interest rate decision
+2026-06-22 14:40:07,633 | INFO |     Got 0 articles
+2026-06-22 14:40:07,934 | INFO |   Fetching [Monetary_Policy] — inflation report CPI
+2026-06-22 14:40:08,810 | INFO |     Got 2 articles
+2026-06-22 14:40:08,821 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:09,122 | INFO |   Fetching [Monetary_Policy] — central bank guidance
+2026-06-22 14:40:09,806 | INFO |     Got 2 articles
+2026-06-22 14:40:09,818 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:10,119 | INFO |   Fetching [Monetary_Policy] — interest rate cuts expected
+2026-06-22 14:40:10,642 | INFO |     Got 9 articles
+2026-06-22 14:40:10,649 | INFO |     Saved articles.parquet (9 rows)
+2026-06-22 14:40:10,951 | INFO |   Fetching [Politics_Elections] — US election markets
+2026-06-22 14:40:11,459 | INFO |     Got 0 articles
+2026-06-22 14:40:11,759 | INFO |   Fetching [Politics_Elections] — government shutdown risk
+2026-06-22 14:40:12,324 | INFO |     Got 0 articles
+2026-06-22 14:40:12,625 | INFO |   Fetching [Politics_Elections] — debt ceiling negotiations
+2026-06-22 14:40:13,175 | INFO |     Got 0 articles
+2026-06-22 14:40:13,476 | INFO |   Fetching [Politics_Elections] — new trade tariffs
+2026-06-22 14:40:14,102 | INFO |     Got 5 articles
+2026-06-22 14:40:14,113 | INFO |     Saved articles.parquet (5 rows)
+2026-06-22 14:40:14,414 | INFO |   Fetching [Geopolitics] — Middle East tensions oil
+2026-06-22 14:40:14,942 | INFO |     Got 18 articles
+2026-06-22 14:40:14,950 | INFO |     Saved articles.parquet (18 rows)
+2026-06-22 14:40:15,250 | INFO |   Fetching [Geopolitics] — China Taiwan military
+2026-06-22 14:40:15,752 | INFO |     Got 4 articles
+2026-06-22 14:40:15,762 | INFO |     Saved articles.parquet (4 rows)
+2026-06-22 14:40:16,063 | INFO |   Fetching [Geopolitics] — Russia Ukraine war economy
+2026-06-22 14:40:16,578 | INFO |     Got 4 articles
+2026-06-22 14:40:16,589 | INFO |     Saved articles.parquet (4 rows)
+2026-06-22 14:40:16,890 | INFO |   Fetching [Geopolitics] — shipping route disruption
+2026-06-22 14:40:17,445 | INFO |     Got 1 articles
+2026-06-22 14:40:17,452 | INFO |     Saved articles.parquet (1 rows)
+2026-06-22 14:40:17,753 | INFO |   Fetching [Economic_Risk] — recession risk 2025
+2026-06-22 14:40:18,355 | INFO |     Got 0 articles
+2026-06-22 14:40:18,656 | INFO |   Fetching [Economic_Risk] — banking sector stress
+2026-06-22 14:40:19,262 | INFO |     Got 0 articles
+2026-06-22 14:40:19,563 | INFO |   Fetching [Economic_Risk] — GDP slowdown forecast
+2026-06-22 14:40:20,173 | INFO |     Got 0 articles
+2026-06-22 14:40:20,475 | INFO |   Fetching [Economic_Risk] — consumer spending slowdown
+2026-06-22 14:40:21,080 | INFO |     Got 2 articles
+2026-06-22 14:40:21,092 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:21,392 | INFO |   Fetching [Corporate_Catalysts] — earnings results quarterly
+2026-06-22 14:40:21,884 | INFO |     Got 9 articles
+2026-06-22 14:40:21,896 | INFO |     Saved articles.parquet (9 rows)
+2026-06-22 14:40:22,196 | INFO |   Fetching [Corporate_Catalysts] — major IPO stock market
+2026-06-22 14:40:22,724 | INFO |     Got 8 articles
+2026-06-22 14:40:22,730 | INFO |     Saved articles.parquet (8 rows)
+2026-06-22 14:40:23,031 | INFO |   Fetching [Corporate_Catalysts] — merger acquisition deal
+2026-06-22 14:40:23,635 | INFO |     Got 12 articles
+2026-06-22 14:40:23,642 | INFO |     Saved articles.parquet (12 rows)
+2026-06-22 14:40:23,943 | INFO |   Fetching [Corporate_Catalysts] — layoffs tech sector
+2026-06-22 14:40:24,482 | INFO |     Got 2 articles
+2026-06-22 14:40:24,489 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:24,789 | INFO |   Fetching [Technology_AI] — AI regulation OpenAI
+2026-06-22 14:40:25,379 | INFO |     Got 6 articles
+2026-06-22 14:40:25,389 | INFO |     Saved articles.parquet (6 rows)
+2026-06-22 14:40:25,690 | INFO |   Fetching [Technology_AI] — chip semiconductor NVIDIA
+2026-06-22 14:40:26,246 | INFO |     Got 7 articles
+2026-06-22 14:40:26,254 | INFO |     Saved articles.parquet (7 rows)
+2026-06-22 14:40:26,554 | INFO |   Fetching [Technology_AI] — big tech antitrust
+2026-06-22 14:40:27,094 | INFO |     Got 2 articles
+2026-06-22 14:40:27,105 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:27,406 | INFO |   Fetching [Technology_AI] — cybersecurity breach
+2026-06-22 14:40:27,881 | INFO |     Got 13 articles
+2026-06-22 14:40:27,892 | INFO |     Saved articles.parquet (13 rows)
+2026-06-22 14:40:28,192 | INFO |   Fetching [Energy_Commodities] — OPEC oil production
+2026-06-22 14:40:28,710 | INFO |     Got 5 articles
+2026-06-22 14:40:28,722 | INFO |     Saved articles.parquet (5 rows)
+2026-06-22 14:40:29,023 | INFO |   Fetching [Energy_Commodities] — oil price forecast
+2026-06-22 14:40:29,506 | INFO |     Got 4 articles
+2026-06-22 14:40:29,511 | INFO |     Saved articles.parquet (4 rows)
+2026-06-22 14:40:29,812 | INFO |   Fetching [Energy_Commodities] — gold price rally
+2026-06-22 14:40:30,303 | INFO |     Got 2 articles
+2026-06-22 14:40:30,313 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:30,614 | INFO |   Fetching [Energy_Commodities] — natural gas shortage
+2026-06-22 14:40:31,153 | INFO |     Got 0 articles
+2026-06-22 14:40:31,455 | INFO |   Fetching [Market_Sentiment] — stock market rally
+2026-06-22 14:40:31,988 | INFO |     Got 20 articles
+2026-06-22 14:40:31,999 | INFO |     Saved articles.parquet (20 rows)
+2026-06-22 14:40:32,300 | INFO |   Fetching [Market_Sentiment] — market volatility VIX
+2026-06-22 14:40:32,765 | INFO |     Got 2 articles
+2026-06-22 14:40:32,773 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:33,073 | INFO |   Fetching [Market_Sentiment] — bull market outlook
+2026-06-22 14:40:33,540 | INFO |     Got 2 articles
+2026-06-22 14:40:33,551 | INFO |     Saved articles.parquet (2 rows)
+2026-06-22 14:40:33,853 | INFO |   Fetching [Market_Sentiment] — market correction crash
+2026-06-22 14:40:34,415 | INFO |     Got 0 articles
+2026-06-22 14:40:34,717 | INFO | === DONE: 33 succeeded, 0 failed ===
+2026-07-14 11:51:53,371 | INFO | === STARTING NewsAPI Extract | Date: 2026-07-14 | From: 2026-07-07 ===
+2026-07-14 11:51:53,372 | INFO |   Fetching [Monetary_Policy] — Federal Reserve rate decision
+2026-07-14 11:51:53,912 | INFO |     Got 1 articles
+2026-07-14 11:51:53,953 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:51:54,254 | INFO |   Fetching [Monetary_Policy] — ECB interest rate decision
+2026-07-14 11:51:54,580 | INFO |     Got 0 articles
+2026-07-14 11:51:54,881 | INFO |   Fetching [Monetary_Policy] — inflation report CPI
+2026-07-14 11:51:55,172 | INFO |     Got 1 articles
+2026-07-14 11:51:55,180 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:51:55,482 | INFO |   Fetching [Monetary_Policy] — central bank guidance
+2026-07-14 11:51:55,801 | INFO |     Got 5 articles
+2026-07-14 11:51:55,811 | INFO |     Saved articles.parquet (5 rows)
+2026-07-14 11:51:56,111 | INFO |   Fetching [Monetary_Policy] — interest rate cuts expected
+2026-07-14 11:51:56,421 | INFO |     Got 1 articles
+2026-07-14 11:51:56,431 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:51:56,731 | INFO |   Fetching [Politics_Elections] — US election markets
+2026-07-14 11:51:57,066 | INFO |     Got 2 articles
+2026-07-14 11:51:57,074 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:51:57,376 | INFO |   Fetching [Politics_Elections] — government shutdown risk
+2026-07-14 11:51:57,960 | INFO |     Got 2 articles
+2026-07-14 11:51:57,981 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:51:58,283 | INFO |   Fetching [Politics_Elections] — debt ceiling negotiations
+2026-07-14 11:51:58,891 | INFO |     Got 0 articles
+2026-07-14 11:51:59,192 | INFO |   Fetching [Politics_Elections] — new trade tariffs
+2026-07-14 11:51:59,937 | INFO |     Got 16 articles
+2026-07-14 11:51:59,950 | INFO |     Saved articles.parquet (16 rows)
+2026-07-14 11:52:00,251 | INFO |   Fetching [Geopolitics] — Middle East tensions oil
+2026-07-14 11:52:00,614 | INFO |     Got 20 articles
+2026-07-14 11:52:00,625 | INFO |     Saved articles.parquet (20 rows)
+2026-07-14 11:52:00,926 | INFO |   Fetching [Geopolitics] — China Taiwan military
+2026-07-14 11:52:01,260 | INFO |     Got 2 articles
+2026-07-14 11:52:01,266 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:52:01,568 | INFO |   Fetching [Geopolitics] — Russia Ukraine war economy
+2026-07-14 11:52:01,980 | INFO |     Got 2 articles
+2026-07-14 11:52:01,988 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:52:02,289 | INFO |   Fetching [Geopolitics] — shipping route disruption
+2026-07-14 11:52:02,570 | INFO |     Got 0 articles
+2026-07-14 11:52:02,870 | INFO |   Fetching [Economic_Risk] — recession risk 2025
+2026-07-14 11:52:03,204 | INFO |     Got 1 articles
+2026-07-14 11:52:03,214 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:03,515 | INFO |   Fetching [Economic_Risk] — banking sector stress
+2026-07-14 11:52:03,849 | INFO |     Got 0 articles
+2026-07-14 11:52:04,151 | INFO |   Fetching [Economic_Risk] — GDP slowdown forecast
+2026-07-14 11:52:04,536 | INFO |     Got 0 articles
+2026-07-14 11:52:04,837 | INFO |   Fetching [Economic_Risk] — consumer spending slowdown
+2026-07-14 11:52:05,196 | INFO |     Got 0 articles
+2026-07-14 11:52:05,497 | INFO |   Fetching [Corporate_Catalysts] — earnings results quarterly
+2026-07-14 11:52:05,870 | INFO |     Got 19 articles
+2026-07-14 11:52:05,880 | INFO |     Saved articles.parquet (19 rows)
+2026-07-14 11:52:06,181 | INFO |   Fetching [Corporate_Catalysts] — major IPO stock market
+2026-07-14 11:52:06,571 | INFO |     Got 4 articles
+2026-07-14 11:52:06,580 | INFO |     Saved articles.parquet (4 rows)
+2026-07-14 11:52:06,881 | INFO |   Fetching [Corporate_Catalysts] — merger acquisition deal
+2026-07-14 11:52:07,254 | INFO |     Got 6 articles
+2026-07-14 11:52:07,260 | INFO |     Saved articles.parquet (6 rows)
+2026-07-14 11:52:07,561 | INFO |   Fetching [Corporate_Catalysts] — layoffs tech sector
+2026-07-14 11:52:07,912 | INFO |     Got 1 articles
+2026-07-14 11:52:07,920 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:08,221 | INFO |   Fetching [Technology_AI] — AI regulation OpenAI
+2026-07-14 11:52:08,629 | INFO |     Got 4 articles
+2026-07-14 11:52:08,638 | INFO |     Saved articles.parquet (4 rows)
+2026-07-14 11:52:08,939 | INFO |   Fetching [Technology_AI] — chip semiconductor NVIDIA
+2026-07-14 11:52:09,351 | INFO |     Got 18 articles
+2026-07-14 11:52:09,360 | INFO |     Saved articles.parquet (18 rows)
+2026-07-14 11:52:09,661 | INFO |   Fetching [Technology_AI] — big tech antitrust
+2026-07-14 11:52:10,014 | INFO |     Got 1 articles
+2026-07-14 11:52:10,022 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:10,323 | INFO |   Fetching [Technology_AI] — cybersecurity breach
+2026-07-14 11:52:10,682 | INFO |     Got 7 articles
+2026-07-14 11:52:10,692 | INFO |     Saved articles.parquet (7 rows)
+2026-07-14 11:52:10,994 | INFO |   Fetching [Energy_Commodities] — OPEC oil production
+2026-07-14 11:52:11,344 | INFO |     Got 13 articles
+2026-07-14 11:52:11,375 | INFO |     Saved articles.parquet (13 rows)
+2026-07-14 11:52:11,676 | INFO |   Fetching [Energy_Commodities] — oil price forecast
+2026-07-14 11:52:12,056 | INFO |     Got 1 articles
+2026-07-14 11:52:12,065 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:12,366 | INFO |   Fetching [Energy_Commodities] — gold price rally
+2026-07-14 11:52:12,725 | INFO |     Got 1 articles
+2026-07-14 11:52:12,733 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:13,034 | INFO |   Fetching [Energy_Commodities] — natural gas shortage
+2026-07-14 11:52:13,442 | INFO |     Got 1 articles
+2026-07-14 11:52:13,450 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:13,751 | INFO |   Fetching [Market_Sentiment] — stock market rally
+2026-07-14 11:52:14,164 | INFO |     Got 20 articles
+2026-07-14 11:52:14,174 | INFO |     Saved articles.parquet (20 rows)
+2026-07-14 11:52:14,475 | INFO |   Fetching [Market_Sentiment] — market volatility VIX
+2026-07-14 11:52:14,875 | INFO |     Got 2 articles
+2026-07-14 11:52:14,884 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:52:15,184 | INFO |   Fetching [Market_Sentiment] — bull market outlook
+2026-07-14 11:52:15,514 | INFO |     Got 1 articles
+2026-07-14 11:52:15,524 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:52:15,824 | INFO |   Fetching [Market_Sentiment] — market correction crash
+2026-07-14 11:52:16,312 | INFO |     Got 3 articles
+2026-07-14 11:52:16,317 | INFO |     Saved articles.parquet (3 rows)
+2026-07-14 11:52:16,619 | INFO | === DONE: 33 succeeded, 0 failed ===
+2026-07-14 11:53:46,076 | INFO | === STARTING NewsAPI Extract | Date: 2026-07-14 | From: 2026-07-07 ===
+2026-07-14 11:53:46,076 | INFO |   Fetching [Monetary_Policy] — Federal Reserve rate decision
+2026-07-14 11:53:46,421 | INFO |     Got 1 articles
+2026-07-14 11:53:46,449 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:53:46,750 | INFO |   Fetching [Monetary_Policy] — ECB interest rate decision
+2026-07-14 11:53:47,084 | INFO |     Got 0 articles
+2026-07-14 11:53:47,385 | INFO |   Fetching [Monetary_Policy] — inflation report CPI
+2026-07-14 11:53:47,755 | INFO |     Got 1 articles
+2026-07-14 11:53:47,763 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:53:48,064 | INFO |   Fetching [Monetary_Policy] — central bank guidance
+2026-07-14 11:53:48,393 | INFO |     Got 5 articles
+2026-07-14 11:53:48,402 | INFO |     Saved articles.parquet (5 rows)
+2026-07-14 11:53:48,703 | INFO |   Fetching [Monetary_Policy] — interest rate cuts expected
+2026-07-14 11:53:49,086 | INFO |     Got 1 articles
+2026-07-14 11:53:49,097 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:53:49,397 | INFO |   Fetching [Politics_Elections] — US election markets
+2026-07-14 11:53:49,701 | INFO |     Got 2 articles
+2026-07-14 11:53:49,713 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:53:50,013 | INFO |   Fetching [Politics_Elections] — government shutdown risk
+2026-07-14 11:53:50,419 | INFO |     Got 2 articles
+2026-07-14 11:53:50,427 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:53:50,727 | INFO |   Fetching [Politics_Elections] — debt ceiling negotiations
+2026-07-14 11:53:51,136 | INFO |     Got 0 articles
+2026-07-14 11:53:51,437 | INFO |   Fetching [Politics_Elections] — new trade tariffs
+2026-07-14 11:53:51,750 | INFO |     Got 16 articles
+2026-07-14 11:53:51,758 | INFO |     Saved articles.parquet (16 rows)
+2026-07-14 11:53:52,059 | INFO |   Fetching [Geopolitics] — Middle East tensions oil
+2026-07-14 11:53:52,478 | INFO |     Got 20 articles
+2026-07-14 11:53:52,485 | INFO |     Saved articles.parquet (20 rows)
+2026-07-14 11:53:52,786 | INFO |   Fetching [Geopolitics] — China Taiwan military
+2026-07-14 11:53:53,182 | INFO |     Got 2 articles
+2026-07-14 11:53:53,193 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:53:53,494 | INFO |   Fetching [Geopolitics] — Russia Ukraine war economy
+2026-07-14 11:53:53,901 | INFO |     Got 2 articles
+2026-07-14 11:53:53,909 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:53:54,209 | INFO |   Fetching [Geopolitics] — shipping route disruption
+2026-07-14 11:53:54,515 | INFO |     Got 0 articles
+2026-07-14 11:53:54,816 | INFO |   Fetching [Economic_Risk] — recession risk 2025
+2026-07-14 11:53:55,133 | INFO |     Got 1 articles
+2026-07-14 11:53:55,139 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:53:55,440 | INFO |   Fetching [Economic_Risk] — banking sector stress
+2026-07-14 11:53:55,727 | INFO |     Got 0 articles
+2026-07-14 11:53:56,028 | INFO |   Fetching [Economic_Risk] — GDP slowdown forecast
+2026-07-14 11:53:56,333 | INFO |     Got 0 articles
+2026-07-14 11:53:56,633 | INFO |   Fetching [Economic_Risk] — consumer spending slowdown
+2026-07-14 11:53:56,919 | INFO |     Got 0 articles
+2026-07-14 11:53:57,220 | INFO |   Fetching [Corporate_Catalysts] — earnings results quarterly
+2026-07-14 11:53:57,584 | INFO |     Got 19 articles
+2026-07-14 11:53:57,590 | INFO |     Saved articles.parquet (19 rows)
+2026-07-14 11:53:57,890 | INFO |   Fetching [Corporate_Catalysts] — major IPO stock market
+2026-07-14 11:53:58,221 | INFO |     Got 4 articles
+2026-07-14 11:53:58,229 | INFO |     Saved articles.parquet (4 rows)
+2026-07-14 11:53:58,530 | INFO |   Fetching [Corporate_Catalysts] — merger acquisition deal
+2026-07-14 11:53:58,918 | INFO |     Got 6 articles
+2026-07-14 11:53:58,927 | INFO |     Saved articles.parquet (6 rows)
+2026-07-14 11:53:59,228 | INFO |   Fetching [Corporate_Catalysts] — layoffs tech sector
+2026-07-14 11:53:59,516 | INFO |     Got 1 articles
+2026-07-14 11:53:59,524 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:53:59,825 | INFO |   Fetching [Technology_AI] — AI regulation OpenAI
+2026-07-14 11:54:00,118 | INFO |     Got 4 articles
+2026-07-14 11:54:00,128 | INFO |     Saved articles.parquet (4 rows)
+2026-07-14 11:54:00,429 | INFO |   Fetching [Technology_AI] — chip semiconductor NVIDIA
+2026-07-14 11:54:00,709 | INFO |     Got 18 articles
+2026-07-14 11:54:00,717 | INFO |     Saved articles.parquet (18 rows)
+2026-07-14 11:54:01,018 | INFO |   Fetching [Technology_AI] — big tech antitrust
+2026-07-14 11:54:01,373 | INFO |     Got 1 articles
+2026-07-14 11:54:01,381 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:01,682 | INFO |   Fetching [Technology_AI] — cybersecurity breach
+2026-07-14 11:54:02,005 | INFO |     Got 7 articles
+2026-07-14 11:54:02,015 | INFO |     Saved articles.parquet (7 rows)
+2026-07-14 11:54:02,315 | INFO |   Fetching [Energy_Commodities] — OPEC oil production
+2026-07-14 11:54:02,642 | INFO |     Got 13 articles
+2026-07-14 11:54:02,649 | INFO |     Saved articles.parquet (13 rows)
+2026-07-14 11:54:02,950 | INFO |   Fetching [Energy_Commodities] — oil price forecast
+2026-07-14 11:54:03,290 | INFO |     Got 1 articles
+2026-07-14 11:54:03,300 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:03,601 | INFO |   Fetching [Energy_Commodities] — gold price rally
+2026-07-14 11:54:03,891 | INFO |     Got 1 articles
+2026-07-14 11:54:03,899 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:04,200 | INFO |   Fetching [Energy_Commodities] — natural gas shortage
+2026-07-14 11:54:04,529 | INFO |     Got 1 articles
+2026-07-14 11:54:04,536 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:04,836 | INFO |   Fetching [Market_Sentiment] — stock market rally
+2026-07-14 11:54:05,127 | INFO |     Got 20 articles
+2026-07-14 11:54:05,134 | INFO |     Saved articles.parquet (20 rows)
+2026-07-14 11:54:05,435 | INFO |   Fetching [Market_Sentiment] — market volatility VIX
+2026-07-14 11:54:05,736 | INFO |     Got 2 articles
+2026-07-14 11:54:05,746 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:54:06,047 | INFO |   Fetching [Market_Sentiment] — bull market outlook
+2026-07-14 11:54:06,394 | INFO |     Got 1 articles
+2026-07-14 11:54:06,405 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:06,706 | INFO |   Fetching [Market_Sentiment] — market correction crash
+2026-07-14 11:54:07,068 | INFO |     Got 3 articles
+2026-07-14 11:54:07,079 | INFO |     Saved articles.parquet (3 rows)
+2026-07-14 11:54:07,380 | INFO | === DONE: 33 succeeded, 0 failed ===
+2026-07-14 11:54:20,067 | INFO | === STARTING NewsAPI Extract | Date: 2026-07-14 | From: 2026-07-07 ===
+2026-07-14 11:54:20,068 | INFO |   Fetching [Monetary_Policy] — Federal Reserve rate decision
+2026-07-14 11:54:20,423 | INFO |     Got 1 articles
+2026-07-14 11:54:20,456 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:20,757 | INFO |   Fetching [Monetary_Policy] — ECB interest rate decision
+2026-07-14 11:54:21,134 | INFO |     Got 0 articles
+2026-07-14 11:54:21,434 | INFO |   Fetching [Monetary_Policy] — inflation report CPI
+2026-07-14 11:54:21,724 | INFO |     Got 1 articles
+2026-07-14 11:54:21,731 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:22,031 | INFO |   Fetching [Monetary_Policy] — central bank guidance
+2026-07-14 11:54:22,365 | INFO |     Got 5 articles
+2026-07-14 11:54:22,371 | INFO |     Saved articles.parquet (5 rows)
+2026-07-14 11:54:22,671 | INFO |   Fetching [Monetary_Policy] — interest rate cuts expected
+2026-07-14 11:54:23,086 | INFO |     Got 1 articles
+2026-07-14 11:54:23,094 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:23,394 | INFO |   Fetching [Politics_Elections] — US election markets
+2026-07-14 11:54:23,798 | INFO |     Got 2 articles
+2026-07-14 11:54:23,804 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:54:24,105 | INFO |   Fetching [Politics_Elections] — government shutdown risk
+2026-07-14 11:54:24,414 | INFO |     Got 2 articles
+2026-07-14 11:54:24,425 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:54:24,726 | INFO |   Fetching [Politics_Elections] — debt ceiling negotiations
+2026-07-14 11:54:25,129 | INFO |     Got 0 articles
+2026-07-14 11:54:25,430 | INFO |   Fetching [Politics_Elections] — new trade tariffs
+2026-07-14 11:54:25,720 | INFO |     Got 16 articles
+2026-07-14 11:54:25,727 | INFO |     Saved articles.parquet (16 rows)
+2026-07-14 11:54:26,028 | INFO |   Fetching [Geopolitics] — Middle East tensions oil
+2026-07-14 11:54:26,357 | INFO |     Got 20 articles
+2026-07-14 11:54:26,365 | INFO |     Saved articles.parquet (20 rows)
+2026-07-14 11:54:26,666 | INFO |   Fetching [Geopolitics] — China Taiwan military
+2026-07-14 11:54:26,964 | INFO |     Got 2 articles
+2026-07-14 11:54:26,973 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:54:27,273 | INFO |   Fetching [Geopolitics] — Russia Ukraine war economy
+2026-07-14 11:54:27,573 | INFO |     Got 2 articles
+2026-07-14 11:54:27,583 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:54:27,884 | INFO |   Fetching [Geopolitics] — shipping route disruption
+2026-07-14 11:54:28,233 | INFO |     Got 0 articles
+2026-07-14 11:54:28,533 | INFO |   Fetching [Economic_Risk] — recession risk 2025
+2026-07-14 11:54:28,940 | INFO |     Got 1 articles
+2026-07-14 11:54:28,951 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:29,252 | INFO |   Fetching [Economic_Risk] — banking sector stress
+2026-07-14 11:54:29,527 | INFO |     Got 0 articles
+2026-07-14 11:54:29,828 | INFO |   Fetching [Economic_Risk] — GDP slowdown forecast
+2026-07-14 11:54:30,145 | INFO |     Got 0 articles
+2026-07-14 11:54:30,445 | INFO |   Fetching [Economic_Risk] — consumer spending slowdown
+2026-07-14 11:54:30,764 | INFO |     Got 0 articles
+2026-07-14 11:54:31,065 | INFO |   Fetching [Corporate_Catalysts] — earnings results quarterly
+2026-07-14 11:54:31,378 | INFO |     Got 19 articles
+2026-07-14 11:54:31,388 | INFO |     Saved articles.parquet (19 rows)
+2026-07-14 11:54:31,689 | INFO |   Fetching [Corporate_Catalysts] — major IPO stock market
+2026-07-14 11:54:31,990 | INFO |     Got 4 articles
+2026-07-14 11:54:32,000 | INFO |     Saved articles.parquet (4 rows)
+2026-07-14 11:54:32,301 | INFO |   Fetching [Corporate_Catalysts] — merger acquisition deal
+2026-07-14 11:54:32,601 | INFO |     Got 6 articles
+2026-07-14 11:54:32,614 | INFO |     Saved articles.parquet (6 rows)
+2026-07-14 11:54:32,914 | INFO |   Fetching [Corporate_Catalysts] — layoffs tech sector
+2026-07-14 11:54:33,213 | INFO |     Got 1 articles
+2026-07-14 11:54:33,224 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:33,525 | INFO |   Fetching [Technology_AI] — AI regulation OpenAI
+2026-07-14 11:54:33,842 | INFO |     Got 4 articles
+2026-07-14 11:54:33,847 | INFO |     Saved articles.parquet (4 rows)
+2026-07-14 11:54:34,148 | INFO |   Fetching [Technology_AI] — chip semiconductor NVIDIA
+2026-07-14 11:54:34,456 | INFO |     Got 18 articles
+2026-07-14 11:54:34,466 | INFO |     Saved articles.parquet (18 rows)
+2026-07-14 11:54:34,767 | INFO |   Fetching [Technology_AI] — big tech antitrust
+2026-07-14 11:54:35,162 | INFO |     Got 1 articles
+2026-07-14 11:54:35,166 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:35,467 | INFO |   Fetching [Technology_AI] — cybersecurity breach
+2026-07-14 11:54:35,842 | INFO |     Got 7 articles
+2026-07-14 11:54:35,848 | INFO |     Saved articles.parquet (7 rows)
+2026-07-14 11:54:36,149 | INFO |   Fetching [Energy_Commodities] — OPEC oil production
+2026-07-14 11:54:36,495 | INFO |     Got 13 articles
+2026-07-14 11:54:36,505 | INFO |     Saved articles.parquet (13 rows)
+2026-07-14 11:54:36,806 | INFO |   Fetching [Energy_Commodities] — oil price forecast
+2026-07-14 11:54:37,222 | INFO |     Got 1 articles
+2026-07-14 11:54:37,231 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:37,532 | INFO |   Fetching [Energy_Commodities] — gold price rally
+2026-07-14 11:54:37,835 | INFO |     Got 1 articles
+2026-07-14 11:54:37,846 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:38,147 | INFO |   Fetching [Energy_Commodities] — natural gas shortage
+2026-07-14 11:54:38,466 | INFO |     Got 1 articles
+2026-07-14 11:54:38,477 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:38,778 | INFO |   Fetching [Market_Sentiment] — stock market rally
+2026-07-14 11:54:39,130 | INFO |     Got 20 articles
+2026-07-14 11:54:39,138 | INFO |     Saved articles.parquet (20 rows)
+2026-07-14 11:54:39,438 | INFO |   Fetching [Market_Sentiment] — market volatility VIX
+2026-07-14 11:54:39,778 | INFO |     Got 2 articles
+2026-07-14 11:54:39,789 | INFO |     Saved articles.parquet (2 rows)
+2026-07-14 11:54:40,090 | INFO |   Fetching [Market_Sentiment] — bull market outlook
+2026-07-14 11:54:40,491 | INFO |     Got 1 articles
+2026-07-14 11:54:40,502 | INFO |     Saved articles.parquet (1 rows)
+2026-07-14 11:54:40,802 | INFO |   Fetching [Market_Sentiment] — market correction crash
+2026-07-14 11:54:41,120 | INFO |     Got 3 articles
+2026-07-14 11:54:41,129 | INFO |     Saved articles.parquet (3 rows)
+2026-07-14 11:54:41,430 | INFO | === DONE: 33 succeeded, 0 failed ===

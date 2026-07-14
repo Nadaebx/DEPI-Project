@@ -1,0 +1,10 @@
+2026-07-14 12:07:44,334 | INFO | === STARTING Historical News Silver Transform ===
+2026-07-14 12:07:45,452 | INFO | Loaded 1244184 rows from historical news dataset.
+2026-07-14 12:07:45,458 | INFO | Filtered down to 17926 rows (Year 2021).
+2026-07-14 12:07:45,472 | INFO | Running fast Sentiment Analysis via TextBlob...
+2026-07-14 12:07:47,782 | INFO | === DONE: 17926 articles saved to data\silver\historical_news_articles.parquet ===
+2026-07-14 12:08:16,305 | INFO | === STARTING Historical News Silver Transform ===
+2026-07-14 12:08:17,387 | INFO | Loaded 1244184 rows from historical news dataset.
+2026-07-14 12:08:17,392 | INFO | Filtered down to 17926 rows (Year 2021).
+2026-07-14 12:08:17,409 | INFO | Running fast Sentiment Analysis via TextBlob...
+2026-07-14 12:08:19,652 | INFO | === DONE: 17926 articles saved to data\silver\historical_news_articles.parquet ===

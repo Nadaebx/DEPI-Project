@@ -1,0 +1,129 @@
+# ============================================================
+# Stock Market Data Engineering Project — Configuration
+# ============================================================
+
+project:
+  name: "Stock Market & Financial News Pipeline"
+  version: "1.0.0"
+
+# -------------------------------------------------------
+# DATA PATHS
+# -------------------------------------------------------
+paths:
+  bronze: "data/bronze"
+  silver: "data/silver"
+  gold:   "data/gold"
+  logs:   "data/logs"
+
+# -------------------------------------------------------
+# STOCK TICKERS (grouped by sector)
+# -------------------------------------------------------
+tickers:
+  Technology:
+    - "AAPL"
+    - "MSFT"
+    - "NVDA"
+    - "GOOGL"
+  Finance:
+    - "JPM"
+    - "BAC"
+    - "GS"
+  Energy:
+    - "XOM"
+    - "CVX"
+  Healthcare:
+    - "JNJ"
+    - "PFE"
+  Consumer:
+    - "AMZN"
+    - "WMT"
+    - "KO"
+  Transport:
+    - "TSLA"
+    - "UPS"
+
+# -------------------------------------------------------
+# YAHOO FINANCE SETTINGS
+# -------------------------------------------------------
+yahoo_finance:
+  period: "3mo"
+  interval: "1d"
+  timeout: 30
+
+# -------------------------------------------------------
+# NEWS API SETTINGS
+# -------------------------------------------------------
+news_api:
+  base_url: "https://newsapi.org/v2/everything"
+  language: "en"
+  sort_by: "publishedAt"
+  page_size: 20
+  days_back: 7
+  search_in: "title,description"
+
+# -------------------------------------------------------
+# NEWS TOPICS
+# -------------------------------------------------------
+topics:
+  Monetary_Policy:
+    - "Federal Reserve rate decision"
+    - "ECB interest rate decision"
+    - "inflation report CPI"
+    - "central bank guidance"
+    - "interest rate cuts expected"
+
+  Politics_Elections:
+    - "US election markets"
+    - "government shutdown risk"
+    - "debt ceiling negotiations"
+    - "new trade tariffs"
+
+  Geopolitics:
+    - "Middle East tensions oil"
+    - "China Taiwan military"
+    - "Russia Ukraine war economy"
+    - "shipping route disruption"
+
+  Economic_Risk:
+    - "recession risk 2025"
+    - "banking sector stress"
+    - "GDP slowdown forecast"
+    - "consumer spending slowdown"
+
+  Corporate_Catalysts:
+    - "earnings results quarterly"
+    - "major IPO stock market"
+    - "merger acquisition deal"
+    - "layoffs tech sector"
+
+  Technology_AI:
+    - "AI regulation OpenAI"
+    - "chip semiconductor NVIDIA"
+    - "big tech antitrust"
+    - "cybersecurity breach"
+
+  Energy_Commodities:
+    - "OPEC oil production"
+    - "oil price forecast"
+    - "gold price rally"
+    - "natural gas shortage"
+
+  Market_Sentiment:
+    - "stock market rally"
+    - "market volatility VIX"
+    - "bull market outlook"
+    - "market correction crash"
+
+# -------------------------------------------------------
+# SQLITE DATABASE
+# -------------------------------------------------------
+database:
+  path: "data/gold/warehouse.db"
+
+# -------------------------------------------------------
+# FLASK API
+# -------------------------------------------------------
+api:
+  host: "0.0.0.0"
+  port: 5000
+  debug: true

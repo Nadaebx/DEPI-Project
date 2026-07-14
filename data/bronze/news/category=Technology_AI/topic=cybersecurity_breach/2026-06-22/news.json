@@ -1,0 +1,175 @@
+{
+  "status": "ok",
+  "totalResults": 13,
+  "articles": [
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Anubhuti Vishnoi",
+      "title": "CBSE to NEET: Centre asks ministries to boost defences against AI threats",
+      "description": "Following recent cyberattacks, the Indian government is urging all ministries to bolster defenses against AI-driven threats. A nationwide AI-powered vulnerability assessment is underway for all government digital assets. Ministries must review their cybersecu…",
+      "url": "https://economictimes.indiatimes.com/news/india/cbse-to-neet-centre-asks-ministries-to-boost-defences-against-ai-threats/articleshow/131865152.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-131865440,width-1200,height-630,imgsize-117916,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-06-19T18:31:01Z",
+      "content": "New Delhi: Reeling under a series of cyber attacks, from the CBSE-OSM portal case to Telegram leaks of NEET-UG exam paper that forced a mega exam cancellation, the government has asked all ministries… [+3830 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Dailymail.com"
+      },
+      "author": "Stacy Liberatore",
+      "title": "Seven iPhone models compromised by major security breach... is yours on the list?",
+      "description": "Cybersecurity researchers have uncovered a new security flaw affecting millions of iPhones. Experts warn the weakness could allow attackers to gain deep access to affected devices.",
+      "url": "https://www.dailymail.com/sciencetech/article-15914579/iphone-security-breach-bootrom-vulnerability.html",
+      "urlToImage": "https://i.dailymail.com/1s/2026/06/19/18/105547579-0-Under_Apple_s_classification_system_products_are_considered_vint-a-9_1781888450196.jpg",
+      "publishedAt": "2026-06-19T17:16:28Z",
+      "content": "Cybersecurity researchers have uncovered a new security flaw affecting millions of older iPhones.\r\nThe vulnerability, identified by security firm Paradigm Shift, impacts seven popular iPhone models p… [+4299 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Zeljka Zorz",
+      "title": "Klue breach lead to Salesforce data theft, Huntress affected",
+      "description": "Cybersecurity vendor Huntress was among multiple companies hit by a breach originating at Klue, a market intelligence platform used to integrate CRM and sales data across various business tools. Huntress published a detailed account of the incident on June 18…",
+      "url": "https://www.helpnetsecurity.com/2026/06/19/klue-salesforce-data-breach-huntress/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/19141114/klue-salesforce-1500.webp",
+      "publishedAt": "2026-06-19T12:57:39Z",
+      "content": "Cybersecurity vendor Huntress was among multiple companies hit by a breach originating at Klue, a market intelligence platform used to integrate CRM and sales data across various business tools. \r\nHu… [+3739 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PCMag.com"
+      },
+      "author": "Alan Henry",
+      "title": "As the World Cup Begins, the Internet Enters Its Own High-Stakes Tournament of Scams",
+      "description": "This week in cybersecurity saw a surge of World Cup-related scams, malware hidden in gaming tools, a fake breach-reporting incident that briefly disrupted a state portal, and more.\nThe World Cup is here, which is great news for fans (and my social media feeds…",
+      "url": "https://uk.pcmag.com/security/165678/as-the-world-cup-begins-the-internet-enters-its-own-high-stakes-tournament-of-scams",
+      "urlToImage": "https://sm.pcmag.com/t/pcmag_uk/news/a/as-the-wor/as-the-world-cup-begins-the-internet-enters-its-own-high-sta_43rc.1200.jpg",
+      "publishedAt": "2026-06-19T10:00:00Z",
+      "content": "The World Cup is here, which is great news for fans (and my social media feeds, thankfully), but as with any major event, joy and camaraderie are only one side of the coin. On the other side, scammer… [+6173 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityweek.com"
+      },
+      "author": "Eduard Kovacs",
+      "title": "Kodak Admits Data Breach After ShinyHunters Hack Claims",
+      "description": "Kodak told SecurityWeek it believes there is no threat to its systems or operations as a result of the cybersecurity incident.\nThe post Kodak Admits Data Breach After ShinyHunters Hack Claims appeared first on SecurityWeek.",
+      "url": "https://www.securityweek.com/kodak-admits-data-breach-after-shinyhunters-hack-claims/",
+      "urlToImage": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+      "publishedAt": "2026-06-18T07:18:51Z",
+      "content": "Commercial printing and imaging technologies company Kodak has confirmed suffering a data breach after the ShinyHunters cybercrime group claimed to have stolen information from its systems. \r\nKodak w… [+1497 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PRNewswire"
+      },
+      "author": null,
+      "title": "JCPenney and Catalyst Brands Data Breach: Edelson Lechtzin LLP Launches Investigation Into Exposure of Personal Information",
+      "description": "National class action firm offering free case evaluations to individuals impacted by the JCPenney and Catalyst Brands cybersecurity incident NEWTOWN, Pa., June 18, 2026 /PRNewswire/ -- Edelson Lechtzin LLP, a top-rated national class action law firm, is inves…",
+      "url": "https://www.prnewswire.com/news-releases/jcpenney-and-catalyst-brands-data-breach-edelson-lechtzin-llp-launches-investigation-into-exposure-of-personal-information-302803959.html",
+      "urlToImage": "https://mma.prnewswire.com/media/2457789/logo2_Logo.jpg?p=facebook",
+      "publishedAt": "2026-06-18T04:59:00Z",
+      "content": "National class action firm offering free case evaluations to individuals impacted by the JCPenney and Catalyst Brands cybersecurity incident \r\nNEWTOWN, Pa., June 18, 2026 /PRNewswire/ -- Edelson Lech… [+2717 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "PRNewswire"
+      },
+      "author": null,
+      "title": "The Credit Pros Data Breach: Edelson Lechtzin LLP Launches Investigation Into Exposure of Personal Information",
+      "description": "National class action firm offering free case evaluations to individuals impacted by the Credit Pros cybersecurity incident WEST PALM BEACH, Fla., June 17, 2026 /PRNewswire/ -- Edelson Lechtzin LLP, a national class action law firm, is investigating data priv…",
+      "url": "https://www.prnewswire.com/news-releases/the-credit-pros-data-breach-edelson-lechtzin-llp-launches-investigation-into-exposure-of-personal-information-302803885.html",
+      "urlToImage": "https://mma.prnewswire.com/media/2457789/logo2_Logo.jpg?p=facebook",
+      "publishedAt": "2026-06-18T03:53:00Z",
+      "content": "National class action firm offering free case evaluations to individuals impacted by the Credit Pros cybersecurity incident \r\nWEST PALM BEACH, Fla., June 17, 2026 /PRNewswire/ -- Edelson Lechtzin LLP… [+2494 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Help Net Security"
+      },
+      "author": "Sinisa Markovic",
+      "title": "Another healthcare firm attacked days after Novo Nordisk breach",
+      "description": "Medical technology company iRhythm Holdings disclosed a cyberattack involving certain third-party-hosted business applications that resulted in the theft of patient protected health information, proprietary data, and other personal data. The company discovere…",
+      "url": "https://www.helpnetsecurity.com/2026/06/17/irhythm-data-breach-patient-health-information-stolen/",
+      "urlToImage": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/28101246/data-breach-red.webp",
+      "publishedAt": "2026-06-17T14:51:03Z",
+      "content": "Medical technology company iRhythm Holdings disclosed a cyberattack involving certain third-party-hosted business applications that resulted in the theft of patient protected health information, prop… [+3240 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "Kodak confirms data breach claimed by ShinyHunters extortion gang",
+      "description": "Kodak has confirmed that it's working with external cybersecurity experts to investigate a security breach after hackers gained access to some of the company's data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/kodak-confirms-data-breach-claimed-by-shinyhunters-extortion-gang/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/06/17/Kodak_headpic.jpg",
+      "publishedAt": "2026-06-17T07:07:56Z",
+      "content": "Kodak has confirmed that it's working with external cybersecurity experts to investigate a security breach after hackers gained access to some of the company's data.\r\nFounded in 1880 as the Eastman K… [+2374 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Risky.biz"
+      },
+      "author": "James Wilson",
+      "title": "Risky Business #842 -- Anthropic needs an adult in the C suite",
+      "description": "On this week’s show Patrick Gray, Adam Boileau and James Wilson discuss the week’s cybersecurity news. They cover:\n\n<ul>\n <li>Anthropic’s Fable 5 and Mythos 5 get nuked by the US government four days after launch “because security”</li>\n <li>Why “guardrails” …",
+      "url": "https://risky.biz/RB842/",
+      "urlToImage": "https://risky.biz/static/img/RB-OG-Social.jpg",
+      "publishedAt": "2026-06-17T04:04:41Z",
+      "content": "Presented by\r\nOn this weeks show Patrick Gray, Adam Boileau and James Wilson discuss the weeks cybersecurity news. They cover:\r\n<ul><li>Anthropics Fable 5 and Mythos 5 get nuked by the US government … [+2922 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Editorial Team",
+      "title": "Hacking group claims major hack of Novo Nordisk, seeks $25M ransom",
+      "description": "The breach highlights vulnerabilities in pharmaceutical cybersecurity, potentially leading to regulatory scrutiny and increased security investments.\nThe post Hacking group claims major hack of Novo Nordisk, seeks $25M ransom appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/fulcrumsec-novo-nordisk-hack-ransom/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/06/16180412/photo-of-novo-nordisk-flags-800x420.jpeg",
+      "publishedAt": "2026-06-16T22:04:19Z",
+      "content": "Cyber extortion group FulcrumSec says it spent two months inside the pharma giant's networks and walked away with over a terabyte of sensitive data One of the world’s largest pharmaceutical companies… [+2450 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Snopes.com"
+      },
+      "author": "Taija PerryCook",
+      "title": "DOGE whistleblower's brake line was cut after Musk posted about him on X: Timeline of what we know",
+      "description": "On April 20, 2025, federal information technology staffer Dan Berulis discovered his car’s brake line had been cut a day after tech mogul and Trump adviser Elon Musk posted on X that Berulis had committed a crime by filing a whistleblower report alleging memb…",
+      "url": "https://www.snopes.com//fact-check/musk-doge-whistleblower-brakes-cut/",
+      "urlToImage": "https://mediaproxy.snopes.com/width/1200/https://media.snopes.com/2026/06/cut_brake_lines_-_dan_berulis_whistleblower_story.png",
+      "publishedAt": "2026-06-15T15:00:00Z",
+      "content": "Claim:\r\nOn April 20, 2025, federal information technology staffer Dan Berulis discovered his cars brake line had been cut a day after tech mogul and Trump adviser Elon Musk posted on X that Berulis h… [+9591 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Securityaffairs.com"
+      },
+      "author": "Pierluigi Paganini",
+      "title": "Novo Nordisk Confirms Data Theft: What Attackers Took and What They Didn’t",
+      "description": "Novo Nordisk suffered a cyberattack where clinical trial data was copied. The breach is confirmed, but no threat actor has claimed responsibility. The Danish pharmaceutical giant Novo Nordisk disclosed a cybersecurity breach that resulted in unauthorized acce…",
+      "url": "https://securityaffairs.com/193650/security/novo-nordisk-confirms-data-theft-what-attackers-took-and-what-they-didnt.html",
+      "urlToImage": "https://securityaffairs.com/wp-content/uploads/2026/06/image-40.png",
+      "publishedAt": "2026-06-15T13:13:40Z",
+      "content": "Novo Nordisk Confirms Data Theft: What Attackers Took and What They Didn’t\r\nThe Danish pharmaceutical giant Novo Nordisk disclosed a cybersecurity breach that resulted in unauthorized access to inter… [+3162 chars]"
+    }
+  ]
+}

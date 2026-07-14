@@ -1,0 +1,24 @@
+2026-06-22 14:40:35,427 | INFO | === STARTING Stock Silver Transform ===
+2026-06-22 14:40:35,429 | INFO | Found 16 price files in Bronze layer
+2026-06-22 14:40:36,563 | INFO | Raw rows loaded: 1024
+2026-06-22 14:40:36,583 | INFO | Dropped 0 duplicate rows
+2026-06-22 14:40:36,618 | INFO | === DONE: 1024 rows saved to data\silver\stock_prices.parquet ===
+2026-06-22 14:40:36,620 | INFO | Symbols: 16 | Date range: 2026-03-19 00:00:00 → 2026-06-18 00:00:00
+2026-07-14 11:52:17,621 | INFO | === STARTING Stock Silver Transform ===
+2026-07-14 11:52:17,624 | INFO | Found 32 price files in Bronze layer
+2026-07-14 11:52:18,351 | INFO | Raw rows loaded: 2016
+2026-07-14 11:52:18,390 | INFO | Dropped 752 duplicate rows
+2026-07-14 11:52:18,432 | INFO | === DONE: 1264 rows saved to data\silver\stock_prices.parquet ===
+2026-07-14 11:52:18,435 | INFO | Symbols: 16 | Date range: 2026-03-19 00:00:00 → 2026-07-13 00:00:00
+2026-07-14 11:54:08,109 | INFO | === STARTING Stock Silver Transform ===
+2026-07-14 11:54:08,112 | INFO | Found 32 price files in Bronze layer
+2026-07-14 11:54:08,382 | INFO | Raw rows loaded: 2016
+2026-07-14 11:54:08,402 | INFO | Dropped 752 duplicate rows
+2026-07-14 11:54:08,426 | INFO | === DONE: 1264 rows saved to data\silver\stock_prices.parquet ===
+2026-07-14 11:54:08,428 | INFO | Symbols: 16 | Date range: 2026-03-19 00:00:00 → 2026-07-13 00:00:00
+2026-07-14 11:54:42,149 | INFO | === STARTING Stock Silver Transform ===
+2026-07-14 11:54:42,152 | INFO | Found 32 price files in Bronze layer
+2026-07-14 11:54:42,332 | INFO | Raw rows loaded: 2016
+2026-07-14 11:54:42,343 | INFO | Dropped 752 duplicate rows
+2026-07-14 11:54:42,369 | INFO | === DONE: 1264 rows saved to data\silver\stock_prices.parquet ===
+2026-07-14 11:54:42,371 | INFO | Symbols: 16 | Date range: 2026-03-19 00:00:00 → 2026-07-13 00:00:00

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 4,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Skepticalscience.com"
+      },
+      "author": null,
+      "title": "Skeptical Science New Research for Week #25 2026",
+      "description": "Open access notables\nRapid rebound hides glacier mass loss from satellite observations in Alaska and Iceland, Sasgen et al., Communications Earth & Environment\n\nTime-variable satellite gravimetry constrains global glacier mass change, but requires correction …",
+      "url": "https://skepticalscience.com/new_research_2026_25.html",
+      "urlToImage": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
+      "publishedAt": "2026-06-18T05:35:04Z",
+      "content": "Posted on 18 June 2026 by Doug Bostrom, Marc Kodack\r\nOpen access notables\r\nRapid rebound hides glacier mass loss from satellite observations in Alaska and Iceland, Sasgen et al., Communications Earth… [+56095 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "theguardian.com",
+      "title": "Surprisingly benign UK inflation data signals a softer Iran war hit than feared",
+      "description": "War’s impact on UK cost of living more muted than first forecast suggesting fuel price rises have failed to spill out more widely across UK plc\nUK inflation stays at 2.8% as slowing food prices offset transport costs\nBusiness live – latest updates\nAs soon as …",
+      "url": "https://biztoc.com/x/5f0831d3a02108ac",
+      "urlToImage": "https://biztoc.com/cdn/5f0831d3a02108ac_s.webp",
+      "publishedAt": "2026-06-17T09:38:15Z",
+      "content": "Wars impact on UK cost of living more muted than first forecast suggesting fuel price rises have failed to spill out more widely across UK plcUK inflation stays at 2.8% as slowing food prices offset … [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "oilprice.com",
+      "title": "Banks Slash Oil Price Forecasts After U.S.-Iran Breakthrough",
+      "description": "Morgan Stanley and Goldman Sachs cut their forecast for oil prices towards the end of the year and 2027 following developments in the peace negotiations between the United States and Iran earlier this week.\nMorgan Stanley now sees Brent crude averaging $80 pe…",
+      "url": "https://biztoc.com/x/7b099ea85668f78d",
+      "urlToImage": "https://biztoc.com/cdn/7b099ea85668f78d_s.webp",
+      "publishedAt": "2026-06-16T09:32:49Z",
+      "content": "Morgan Stanley and Goldman Sachs cut their forecast for oil prices towards the end of the year and 2027 following developments in the peace negotiations between the United States and Iran earlier thi… [+152 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "OilPrice.com"
+      },
+      "author": "Irina Slav",
+      "title": "Banks Slash Oil Price Forecasts After U.S.-Iran Breakthrough",
+      "description": "Morgan Stanley and Goldman Sachs cut their forecast for oil prices towards the end of the year and 2027 following developments in the peace negotiations between the United States and Iran earlier this week. Morgan Stanley now sees Brent crude averaging $80 pe…",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Banks-Slash-Oil-Price-Forecasts-After-US-Iran-Breakthrough.html",
+      "urlToImage": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-06-16_kwlnmj1brc.jpg",
+      "publishedAt": "2026-06-16T08:30:00Z",
+      "content": "A surge in oil prices…\r\nWith the Pentagon's rare earth…\r\nBy Irina Slav - Jun 16, 2026, 3:30 AM CDTMorgan Stanley and Goldman Sachs cut their forecast for oil prices towards the end of the year and 20… [+1930 chars]"
+    }
+  ]
+}

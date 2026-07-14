@@ -1,0 +1,71 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "AFP",
+      "title": "US probes Germany's drug pricing policies, opens door to tariffs",
+      "description": "The US has launched a trade probe into Germany's pharmaceutical pricing, alleging it unfairly burdens American commerce and forces the US to shoulder a disproportionate share of global drug development costs. This investigation, under Section 301, could lead …",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/us-probes-germanys-drug-pricing-policies-opens-door-to-tariffs/articleshow/131866263.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-131866359,width-1200,height-630,imgsize-515484,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-06-19T19:37:20Z",
+      "content": "Washington: The United States has launched an investigation into Germany's pharmaceutical pricing policies, a move that could pave the way for new tariffs on Europe's largest economy.The probe, initi… [+1309 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "semafor.com",
+      "title": "Trade between Africa and China surged in 2025",
+      "description": "Trade between Africa and China surged in 2025, new data showed, helping drive increased use of the yuan in international commerce, a key priority for Beijing.\nChina’s recent decision to scrap tariffs on African imports led to an 18% jump in bilateral trade, a…",
+      "url": "https://biztoc.com/x/6bdaaefa014d3c10",
+      "urlToImage": "https://biztoc.com/cdn/6bdaaefa014d3c10_s.webp",
+      "publishedAt": "2026-06-19T10:55:59Z",
+      "content": "Trade between Africa and China surged in 2025, new data showed, helping drive increased use of the yuan in international commerce, a key priority for Beijing.Chinas recent decision to scrap tariffs o… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "OilPrice.com"
+      },
+      "author": "Tsvetana Paraskova",
+      "title": "Shipping Costs Soar as Hormuz Crisis Reshapes Global Trade",
+      "description": "The Middle East war has upended global shipping, raising bunker fuel costs, altering trade routes, and forcing shippers and their container cargo customers to adapt to a new reality. Soaring costs of marine fuels have brought forward the peak cargo shipping s…",
+      "url": "https://oilprice.com/Energy/Energy-General/Shipping-Costs-Soar-as-Hormuz-Crisis-Reshapes-Global-Trade.html",
+      "urlToImage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-06-18_plfk7ngivr.jpg",
+      "publishedAt": "2026-06-18T19:00:00Z",
+      "content": "Alternative export routes, smuggling activity,…\r\nThe United States and Iran…\r\nRothschild analysts say Linde, which…\r\nSet us as your preferred Google source\r\nBy Tsvetana Paraskova - Jun 18, 2026, 2:00… [+4224 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DW (English)"
+      },
+      "author": "Dmytro Hubenko",
+      "title": "EU summit: Leaders to discuss Ukraine, global issues",
+      "description": "European Union leaders are gathering in Brussels for a two-day summit. The meeting is expected to focus on supporting Ukraine, the EU’s next long-term budget, and addressing global economic challenges. DW has more. The two-day summit is to focus on three topi…",
+      "url": "https://www.dw.com/en/eu-summit-leaders-to-discuss-ukraine-global-issues/live-77613962",
+      "urlToImage": "https://static.dw.com/image/77613377_6.jpg",
+      "publishedAt": "2026-06-18T16:12:00Z",
+      "content": "Welcome to DW's coverage of the two-day summit of European Union leaders in Brussels, which is expected to focus on support for Ukraine, the EUs next long-term budget, and global economic challenges.… [+716 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Editorial Team",
+      "title": "Trump’s tariffs wiped out 89,000 manufacturing jobs instead of creating them, new report finds",
+      "description": "The tariffs' failure highlights the complexities of trade policy, impacting job creation, economic stability, and international relations.\nThe post Trump’s tariffs wiped out 89,000 manufacturing jobs instead of creating them, new report finds appeared first o…",
+      "url": "https://cryptobriefing.com/trump-tariffs-manufacturing-jobs-report/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/06/15061256/file-donald-trump-official-portrait-jpg-wikimedia-commons-3-800x420.jpeg",
+      "publishedAt": "2026-06-15T10:13:03Z",
+      "content": "The Advancing American Freedom Foundation analysis lands months after the Supreme Court struck down the Liberation Day tariffs as unconstitutional, with businesses now chasing $166 billion in refunds… [+2014 chars]"
+    }
+  ]
+}

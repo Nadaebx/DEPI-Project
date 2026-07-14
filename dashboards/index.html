@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StockPulse — Sector Overview</title>
+  <meta name="description" content="Sector-based stock market dashboard" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <style>
+    /* =====================================================
+       DESIGN TOKENS
+    ===================================================== */
+    :root {
+      --bg-primary:    #0a0e1a;
+      --bg-secondary:  #111827;
+      --bg-card:       rgba(255,255,255,0.04);
+      --bg-card-hover: rgba(255,255,255,0.07);
+      --border:        rgba(255,255,255,0.08);
+      --border-glow:   rgba(99,179,237,0.3);
+
+      --accent-blue:   #63b3ed;
+      --accent-cyan:   #4fd1c7;
+      --accent-green:  #68d391;
+      --accent-red:    #fc8181;
+      --accent-yellow: #f6d860;
+      --accent-purple: #b794f4;
+
+      --text-primary:  #f7fafc;
+      --text-secondary:#a0aec0;
+      --text-muted:    #4a5568;
+
+      --font-main: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+
+      --shadow-card: 0 4px 24px rgba(0,0,0,0.4);
+      --shadow-glow: 0 0 24px rgba(99,179,237,0.15);
+
+      --transition: all 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* =====================================================
+       RESET & BASE
+    ===================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-main);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(99,179,237,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,179,237,0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* =====================================================
+       NAVBAR
+    ===================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,14,26,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+    .navbar-brand .logo-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+    .navbar-brand span { color: var(--accent-blue); }
+
+    .navbar-status {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+    .status-dot {
+      display: inline-block;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      box-shadow: 0 0 6px var(--accent-green);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0.4; }
+    }
+
+    .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* =====================================================
+       LAYOUT
+    ===================================================== */
+    .page-wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .section-header {
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    .section-title {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================
+       SECTOR CARDS
+    ===================================================== */
+    .sector-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .sector-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .sector-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: var(--sector-color, var(--accent-blue));
+    }
+    .sector-card:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-4px);
+      border-color: var(--border-glow);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+
+    .sector-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .sector-name {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+    .sector-count {
+      background: rgba(255,255,255,0.1);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .sector-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      background: rgba(0,0,0,0.2);
+      padding: 1rem;
+      border-radius: var(--radius-md);
+    }
+    .stat-box {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .stat-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.05em;
+    }
+    .stat-val {
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+    
+    .sector-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+      margin-top: auto;
+    }
+    .sector-footer span { font-weight: 600; }
+
+    /* =====================================================
+       MAIN GRID
+    ===================================================== */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    @media(max-width: 900px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+    }
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .chart-wrap {
+      position: relative;
+      height: 300px;
+      width: 100%;
+    }
+
+    /* =====================================================
+       NEWS FEED
+    ===================================================== */
+    .news-feed {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-height: 500px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+    .news-feed::-webkit-scrollbar { width: 6px; }
+    .news-feed::-webkit-scrollbar-track { background: transparent; }
+    .news-feed::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+    .news-item {
+      padding: 1rem;
+      background: rgba(255,255,255,0.02);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+      text-decoration: none;
+      display: block;
+    }
+    .news-item:hover {
+      background: rgba(255,255,255,0.05);
+      border-color: var(--border-glow);
+    }
+    .news-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .news-sector-badge {
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+    .news-date {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+    }
+    .news-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+    .news-desc {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Utility */
+    .change-pos { color: var(--accent-green); }
+    .change-neg { color: var(--accent-red); }
+    .change-flat{ color: var(--text-muted); }
+
+    /* Sector Colors */
+    .bg-tech { --sector-color: var(--accent-purple); }
+    .bg-fin  { --sector-color: var(--accent-blue); }
+    .bg-heal { --sector-color: var(--accent-green); }
+    .bg-ener { --sector-color: var(--accent-yellow); }
+    .bg-cons { --sector-color: var(--accent-cyan); }
+    .bg-indu { --sector-color: var(--accent-red); }
+
+    .badge-tech { background: rgba(179,148,244,0.15); color: var(--accent-purple); }
+    .badge-fin  { background: rgba(99,179,237,0.15);  color: var(--accent-blue); }
+    .badge-heal { background: rgba(104,211,145,0.15); color: var(--accent-green); }
+    .badge-ener { background: rgba(246,216,96,0.15);  color: var(--accent-yellow); }
+    .badge-cons { background: rgba(79,209,199,0.15);  color: var(--accent-cyan); }
+    .badge-indu { background: rgba(252,129,129,0.15); color: var(--accent-red); }
+
+    .loading {
+      display: flex; justify-content: center; align-items: center;
+      padding: 2rem; color: var(--text-muted); gap: 10px;
+    }
+    .spinner {
+      width: 20px; height: 20px;
+      border: 2px solid var(--border);
+      border-top-color: var(--accent-blue);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="logo-icon">📈</div>
+    Stock<span>Pulse</span>
+  </a>
+  <div class="navbar-status">
+    <span><span class="status-dot"></span> Live</span>
+    <span class="last-updated" id="last-updated">Updating...</span>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  
+  <div class="section-header">
+    <h1 class="section-title">Market Sectors</h1>
+    <p class="section-subtitle">Real-time performance across 6 major sectors and 16 companies</p>
+  </div>
+
+  <!-- SECTOR CARDS -->
+  <div class="sector-grid" id="sector-grid">
+    <div class="loading"><div class="spinner"></div>Loading Sectors...</div>
+  </div>
+
+  <!-- CHARTS & NEWS -->
+  <div class="main-grid">
+    <!-- Chart -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Sector Performance Comparison</h2>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="sectorChart"></canvas>
+      </div>
+    </div>
+
+    <!-- News -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title">Latest Market News</h2>
+      </div>
+      <div class="news-feed" id="news-feed">
+        <div class="loading"><div class="spinner"></div>Loading News...</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const API_BASE = "http://localhost:5000/api";
+
+// Utils
+const $ = id => document.getElementById(id);
+const fmt = (n, d=2) => n == null || isNaN(n) ? "—" : Number(n).toFixed(d);
+const fmtK = n => {
+  if (!n) return "—";
+  if (n >= 1e9) return (n/1e9).toFixed(1) + "B";
+  if (n >= 1e6) return (n/1e6).toFixed(1) + "M";
+  if (n >= 1e3) return (n/1e3).toFixed(1) + "K";
+  return n.toLocaleString();
+};
+const changeClass = v => v > 0 ? "change-pos" : v < 0 ? "change-neg" : "change-flat";
+const changeSign = v => v > 0 ? `+${fmt(v)}%` : `${fmt(v)}%`;
+
+const SECTOR_STYLES = {
+  Technology: { cls: "bg-tech", badge: "badge-tech", color: "#b794f4" },
+  Finance:    { cls: "bg-fin",  badge: "badge-fin",  color: "#63b3ed" },
+  Healthcare: { cls: "bg-heal", badge: "badge-heal", color: "#68d391" },
+  Energy:     { cls: "bg-ener", badge: "badge-ener", color: "#f6d860" },
+  Consumer:   { cls: "bg-cons", badge: "badge-cons", color: "#4fd1c7" },
+  Transport:  { cls: "bg-indu", badge: "badge-indu", color: "#fc8181" },
+  Industrial: { cls: "bg-indu", badge: "badge-indu", color: "#fc8181" }
+};
+
+// Fetch API
+async function fetchAPI(endpoint) {
+  try {
+    const res = await fetch(`${API_BASE}/${endpoint}`);
+    if (!res.ok) throw new Error("API Error");
+    const json = await res.json();
+    return json.data;
+  } catch (err) {
+    console.error("Fetch failed", err);
+    return [];
+  }
+}
+
+// Render Sectors
+async function renderSectors() {
+  const sectors = await fetchAPI("sectors"); // vw_sector_performance
+  const grid = $("sector-grid");
+  if (!sectors || sectors.length === 0) {
+    grid.innerHTML = "<div class='loading'>No sector data available.</div>";
+    return;
+  }
+
+  // Get only latest date data
+  const latestDate = sectors[0].trade_date;
+  
+  const now = new Date();
+  const timeString = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ' ' + now.toLocaleTimeString('en-US');
+  $("last-updated").textContent = `Updated: ${timeString}`;
+  
+  const currentSectors = sectors.filter(s => s.trade_date === latestDate);
+  
+  grid.innerHTML = "";
+  
+  currentSectors.forEach(s => {
+    const style = SECTOR_STYLES[s.sector] || SECTOR_STYLES.Finance;
+    const card = document.createElement("a");
+    card.href = `sector.html?sector=${encodeURIComponent(s.sector)}`;
+    card.className = `sector-card ${style.cls}`;
+    card.innerHTML = `
+      <div class="sector-header">
+        <div class="sector-name">${s.sector}</div>
+        <div class="sector-count">${s.num_stocks} Companies</div>
+      </div>
+      <div class="sector-stats">
+        <div class="stat-box">
+          <div class="stat-label">Avg Return</div>
+          <div class="stat-val ${changeClass(s.avg_daily_return)}">${changeSign(s.avg_daily_return)}</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Volume</div>
+          <div class="stat-val" style="color:var(--text-primary)">${fmtK(s.total_volume)}</div>
+        </div>
+      </div>
+      <div class="sector-footer">
+        <div>Avg Price: <span>$${fmt(s.avg_close_price)}</span></div>
+        <div style="color:var(--accent-blue)">View Sector &rarr;</div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+
+  renderChart(currentSectors);
+}
+
+// Render Chart
+function renderChart(sectors) {
+  Chart.defaults.color = "#a0aec0";
+  Chart.defaults.font.family = "'Inter', sans-serif";
+  Chart.defaults.borderColor = "rgba(255,255,255,0.05)";
+
+  const ctx = document.getElementById("sectorChart").getContext("2d");
+  
+  sectors.sort((a,b) => b.avg_daily_return - a.avg_daily_return);
+
+  new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels: sectors.map(s => s.sector),
+      datasets: [{
+        label: "Avg Daily Return %",
+        data: sectors.map(s => s.avg_daily_return),
+        backgroundColor: sectors.map(s => {
+          const color = (SECTOR_STYLES[s.sector] || SECTOR_STYLES.Finance).color;
+          return color;
+        }),
+        borderRadius: 6
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: "rgba(10,14,26,0.9)",
+          titleFont: { size: 14 },
+          padding: 12
+        }
+      },
+      scales: {
+        y: { beginAtZero: true, grid: { color: "rgba(255,255,255,0.05)" } },
+        x: { grid: { display: false } }
+      }
+    }
+  });
+}
+
+// Render News
+async function renderNews() {
+  const news = await fetchAPI("news?limit=20"); // Fetches all recent news
+  const feed = $("news-feed");
+  
+  if (!news || news.length === 0) {
+    feed.innerHTML = "<div class='loading'>No news available.</div>";
+    return;
+  }
+  
+  feed.innerHTML = "";
+  news.forEach(n => {
+    // Determine sector from the news item if available, or just map category
+    const sectorName = n.sector || n.category || "General";
+    const badgeStyle = SECTOR_STYLES[sectorName]?.badge || "badge-fin";
+    
+    feed.innerHTML += `
+      <a href="${n.url}" target="_blank" class="news-item">
+        <div class="news-meta">
+          <span class="news-sector-badge ${badgeStyle}">${sectorName.replace('_',' ')}</span>
+          <span class="news-date">${n.published_date}</span>
+        </div>
+        <div class="news-title">${n.title}</div>
+        <div class="news-desc">${n.description || ""}</div>
+      </a>
+    `;
+  });
+}
+
+// Init
+renderSectors();
+renderNews();
+
+</script>
+</body>
+</html>

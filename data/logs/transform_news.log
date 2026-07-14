@@ -1,0 +1,54 @@
+2026-06-22 14:40:37,309 | INFO | === STARTING News Silver Transform | TextBlob: True ===
+2026-06-22 14:40:37,313 | INFO | Found 24 article files in Bronze layer
+2026-06-22 14:40:37,821 | INFO | Raw articles loaded: 161
+2026-06-22 14:40:37,824 | INFO | Dropped 0 duplicate articles
+2026-06-22 14:40:37,847 | INFO | Running sentiment analysis...
+2026-06-22 14:40:37,990 | INFO | Sentiment distribution:
+sentiment_label
+positive    95
+neutral     46
+negative    20
+2026-06-22 14:40:37,994 | INFO | === DONE: 161 articles saved to data\silver\news_articles.parquet ===
+2026-06-22 14:40:37,995 | INFO | Categories: 8 | Date range: 2026-06-15 → 2026-06-21
+2026-06-29 12:55:10,235 | INFO | === STARTING News Silver Transform | AI (FinBERT): True ===
+2026-06-29 12:55:10,239 | INFO | Found 24 article files in Bronze layer
+2026-06-29 12:55:11,496 | INFO | Raw articles loaded: 161
+2026-06-29 12:55:11,510 | INFO | Dropped 0 duplicate articles
+2026-06-29 12:55:11,552 | INFO | Running advanced AI sentiment analysis (FinBERT)...
+2026-06-29 12:55:18,129 | INFO | Sentiment distribution:
+sentiment_label
+negative    55
+neutral     54
+positive    52
+2026-06-29 12:55:18,140 | INFO | === DONE: 161 articles saved to data\silver\news_articles.parquet ===
+2026-06-29 12:55:18,142 | INFO | Categories: 8 | Date range: 2026-06-15 → 2026-06-21
+2026-07-14 11:52:19,434 | INFO | === STARTING News Silver Transform | AI (FinBERT): False ===
+2026-07-14 11:52:19,441 | INFO | Found 51 article files in Bronze layer
+2026-07-14 11:52:19,676 | INFO | Raw articles loaded: 316
+2026-07-14 11:52:19,684 | INFO | Dropped 5 duplicate articles
+2026-07-14 11:52:19,706 | INFO | Running advanced AI sentiment analysis (FinBERT)...
+2026-07-14 11:52:19,719 | INFO | Sentiment distribution:
+sentiment_label
+neutral    311
+2026-07-14 11:52:19,727 | INFO | === DONE: 311 articles saved to data\silver\news_articles.parquet ===
+2026-07-14 11:52:19,728 | INFO | Categories: 8 | Date range: 2026-06-15 → 2026-07-13
+2026-07-14 11:54:09,188 | INFO | === STARTING News Silver Transform | AI (FinBERT): False ===
+2026-07-14 11:54:09,194 | INFO | Found 51 article files in Bronze layer
+2026-07-14 11:54:09,524 | INFO | Raw articles loaded: 316
+2026-07-14 11:54:09,528 | INFO | Dropped 5 duplicate articles
+2026-07-14 11:54:09,543 | INFO | Running advanced AI sentiment analysis (FinBERT)...
+2026-07-14 11:54:09,550 | INFO | Sentiment distribution:
+sentiment_label
+neutral    311
+2026-07-14 11:54:09,557 | INFO | === DONE: 311 articles saved to data\silver\news_articles.parquet ===
+2026-07-14 11:54:09,558 | INFO | Categories: 8 | Date range: 2026-06-15 → 2026-07-13
+2026-07-14 11:54:43,024 | INFO | === STARTING News Silver Transform | AI (FinBERT): False ===
+2026-07-14 11:54:43,031 | INFO | Found 51 article files in Bronze layer
+2026-07-14 11:54:43,329 | INFO | Raw articles loaded: 316
+2026-07-14 11:54:43,334 | INFO | Dropped 5 duplicate articles
+2026-07-14 11:54:43,347 | INFO | Running advanced AI sentiment analysis (FinBERT)...
+2026-07-14 11:54:43,354 | INFO | Sentiment distribution:
+sentiment_label
+neutral    311
+2026-07-14 11:54:43,359 | INFO | === DONE: 311 articles saved to data\silver\news_articles.parquet ===
+2026-07-14 11:54:43,360 | INFO | Categories: 8 | Date range: 2026-06-15 → 2026-07-13

@@ -1,0 +1,33 @@
+# ============================================================
+# Stock Market Data Engineering Pipeline
+# Python Dependencies
+# ============================================================
+
+# Data extraction
+yfinance==0.2.40
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Data processing
+pandas==2.2.0
+numpy==1.26.4
+pyarrow==15.0.0          # Parquet support
+
+# Configuration
+PyYAML==6.0.1
+
+# NLP / Sentiment & AI ML
+textblob==0.18.0
+torch
+transformers
+
+# Web API (Dashboard backend)
+flask==3.0.2
+flask-cors==4.0.0
+
+# Analytics (optional, fast SQL on parquet)
+duckdb==0.10.0
+
+# Utilities
+tqdm==4.66.2
+colorlog==6.8.2

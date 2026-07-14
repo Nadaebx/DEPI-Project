@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StockPulse — Sector Details</title>
+  <meta name="description" content="Sector-based stock market dashboard" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <style>
+    /* =====================================================
+       DESIGN TOKENS
+    ===================================================== */
+    :root {
+      --bg-primary:    #0a0e1a;
+      --bg-secondary:  #111827;
+      --bg-card:       rgba(255,255,255,0.04);
+      --bg-card-hover: rgba(255,255,255,0.07);
+      --border:        rgba(255,255,255,0.08);
+      --border-glow:   rgba(99,179,237,0.3);
+
+      --accent-blue:   #63b3ed;
+      --accent-cyan:   #4fd1c7;
+      --accent-green:  #68d391;
+      --accent-red:    #fc8181;
+      --accent-yellow: #f6d860;
+      --accent-purple: #b794f4;
+
+      --text-primary:  #f7fafc;
+      --text-secondary:#a0aec0;
+      --text-muted:    #4a5568;
+
+      --font-main: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+
+      --shadow-card: 0 4px 24px rgba(0,0,0,0.4);
+      --shadow-glow: 0 0 24px rgba(99,179,237,0.15);
+
+      --transition: all 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* =====================================================
+       RESET & BASE
+    ===================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-main);
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(99,179,237,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,179,237,0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* =====================================================
+       NAVBAR
+    ===================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,14,26,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+    .navbar-brand .logo-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+    .navbar-brand span { color: var(--accent-blue); }
+    
+    .nav-links {
+      display: flex; gap: 20px; font-size: 0.9rem; font-weight: 600;
+    }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; transition: var(--transition); }
+    .nav-links a:hover { color: var(--accent-blue); }
+
+    /* =====================================================
+       LAYOUT
+    ===================================================== */
+    .page-wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .section-header {
+      margin-bottom: 2.5rem;
+      display: flex; justify-content: space-between; align-items: flex-end;
+    }
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.2rem;
+    }
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--sector-color, var(--text-secondary));
+      font-weight: 600;
+    }
+
+    /* =====================================================
+       COMPANIES GRID
+    ===================================================== */
+    .company-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .company-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transition: var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .company-card:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-4px);
+      border-color: var(--border-glow);
+      box-shadow: var(--shadow-card), var(--shadow-glow);
+    }
+
+    .company-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .company-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px;
+    }
+    .company-symbol {
+      background: rgba(255,255,255,0.1);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
+
+    .company-price-row {
+      display: flex; justify-content: space-between; align-items: flex-end;
+    }
+    .price-main { font-size: 1.8rem; font-family: var(--font-mono); font-weight: 800; line-height: 1;}
+    .price-change { font-size: 0.9rem; font-family: var(--font-mono); font-weight: 600; }
+
+    .company-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 5px;
+    }
+    .metric { display: flex; flex-direction: column; }
+    .metric-label { font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+    .metric-val { font-size: 0.9rem; color: var(--text-secondary); font-family: var(--font-mono); font-weight: 600;}
+
+    /* Sparkline */
+    .sparkline-wrap {
+      height: 60px;
+      width: 100%;
+      margin-top: auto;
+    }
+
+    /* Sector Colors */
+    .bg-tech { --sector-color: var(--accent-purple); }
+    .bg-fin  { --sector-color: var(--accent-blue); }
+    .bg-heal { --sector-color: var(--accent-green); }
+    .bg-ener { --sector-color: var(--accent-yellow); }
+    .bg-cons { --sector-color: var(--accent-cyan); }
+    .bg-indu { --sector-color: var(--accent-red); }
+
+    .change-pos { color: var(--accent-green); }
+    .change-neg { color: var(--accent-red); }
+    .change-flat{ color: var(--text-muted); }
+
+    .loading {
+      display: flex; justify-content: center; align-items: center;
+      padding: 2rem; color: var(--text-muted); gap: 10px; grid-column: 1 / -1;
+    }
+    .spinner {
+      width: 20px; height: 20px;
+      border: 2px solid var(--border);
+      border-top-color: var(--accent-blue);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="logo-icon">📈</div>
+    Stock<span>Pulse</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html">&larr; Back to Sectors</a>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  
+  <div class="section-header">
+    <div>
+      <h1 class="section-title" id="page-title">Sector Name</h1>
+      <p class="section-subtitle" id="page-subtitle">Companies Overview</p>
+    </div>
+  </div>
+
+  <div class="company-grid" id="company-grid">
+    <div class="loading"><div class="spinner"></div>Loading Companies...</div>
+  </div>
+
+  <div class="section-header" style="margin-top: 4rem; margin-bottom: 1.5rem;">
+    <div>
+      <h2 class="section-title" style="font-size: 1.8rem;">Sector News & Event Impact</h2>
+      <p class="section-subtitle">How major news events impacted the overall sector</p>
+    </div>
+  </div>
+  
+  <div class="news-feed" id="news-feed" style="max-height: none;">
+    <div class="loading"><div class="spinner"></div>Loading News...</div>
+  </div>
+
+</div>
+
+<script>
+const API_BASE = "http://localhost:5000/api";
+
+const urlParams = new URLSearchParams(window.location.search);
+const sectorName = urlParams.get('sector') || "Technology";
+
+const $ = id => document.getElementById(id);
+const fmt = (n, d=2) => n == null || isNaN(n) ? "—" : Number(n).toFixed(d);
+const fmtK = n => {
+  if (!n) return "—";
+  if (n >= 1e9) return (n/1e9).toFixed(1) + "B";
+  if (n >= 1e6) return (n/1e6).toFixed(1) + "M";
+  if (n >= 1e3) return (n/1e3).toFixed(1) + "K";
+  return n.toLocaleString();
+};
+const changeClass = v => v > 0 ? "change-pos" : v < 0 ? "change-neg" : "change-flat";
+const changeSign = v => v > 0 ? `+${fmt(v)}%` : `${fmt(v)}%`;
+
+const SECTOR_STYLES = {
+  Technology: { cls: "bg-tech", color: "#b794f4" },
+  Finance:    { cls: "bg-fin",  color: "#63b3ed" },
+  Healthcare: { cls: "bg-heal", color: "#68d391" },
+  Energy:     { cls: "bg-ener", color: "#f6d860" },
+  Consumer:   { cls: "bg-cons", color: "#4fd1c7" },
+  Transport:  { cls: "bg-indu", color: "#fc8181" },
+  Industrial: { cls: "bg-indu", color: "#fc8181" }
+};
+
+$("page-title").textContent = sectorName + " Sector";
+$("page-title").className = "section-title " + (SECTOR_STYLES[sectorName]?.cls || "");
+$("page-subtitle").style.color = SECTOR_STYLES[sectorName]?.color || "var(--accent-blue)";
+
+async function fetchAPI(endpoint) {
+  try {
+    const res = await fetch(`${API_BASE}/${endpoint}`);
+    if (!res.ok) throw new Error("API Error");
+    const json = await res.json();
+    return json.data;
+  } catch (err) {
+    console.error("Fetch failed", err);
+    return [];
+  }
+}
+
+async function renderCompanies() {
+  const companies = await fetchAPI(`sector?name=${encodeURIComponent(sectorName)}`);
+  const grid = $("company-grid");
+  
+  if (!companies || companies.length === 0) {
+    grid.innerHTML = "<div class='loading'>No companies found in this sector.</div>";
+    return;
+  }
+  
+  grid.innerHTML = "";
+  
+  // Fetch mini history for all to draw sparklines (in parallel)
+  const historyPromises = companies.map(c => fetchAPI(`history?symbol=${c.symbol}&limit=30`));
+  const histories = await Promise.all(historyPromises);
+
+  companies.forEach((c, idx) => {
+    const hist = histories[idx] || [];
+    const card = document.createElement("a");
+    card.href = `company.html?symbol=${c.symbol}`;
+    card.className = "company-card";
+    
+    card.innerHTML = `
+      <div class="company-header">
+        <div class="company-name" title="${c.company_name}">${c.company_name}</div>
+        <div class="company-symbol">${c.symbol}</div>
+      </div>
+      
+      <div class="company-price-row">
+        <div class="price-main">$${fmt(c.latest_price)}</div>
+        <div class="price-change ${changeClass(c.latest_return_pct)}">
+          ${changeSign(c.latest_return_pct)}
+        </div>
+      </div>
+      
+      <div class="company-metrics">
+        <div class="metric">
+          <span class="metric-label">Market Cap</span>
+          <span class="metric-val">$${fmtK(c.market_cap)}</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Volume</span>
+          <span class="metric-val">${fmtK(c.latest_volume)}</span>
+        </div>
+      </div>
+      
+      <div class="sparkline-wrap">
+        <canvas id="sparkline-${c.symbol}"></canvas>
+      </div>
+    `;
+    grid.appendChild(card);
+
+    // Draw sparkline
+    if (hist.length > 0) {
+      setTimeout(() => {
+        const ctx = document.getElementById(`sparkline-${c.symbol}`).getContext("2d");
+        const prices = hist.map(h => h.close_price);
+        const labels = hist.map(h => h.trade_date);
+        
+        const isUp = prices[prices.length-1] >= prices[0];
+        const lineColor = isUp ? "#68d391" : "#fc8181";
+
+        new Chart(ctx, {
+          type: "line",
+          data: {
+            labels: labels,
+            datasets: [{
+              data: prices,
+              borderColor: lineColor,
+              borderWidth: 2,
+              tension: 0.3,
+              pointRadius: 0
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false }, tooltip: { enabled: false } },
+            scales: {
+              x: { display: false },
+              y: { display: false }
+            },
+            interaction: { mode: 'index', intersect: false }
+          }
+        });
+      }, 50);
+    }
+  });
+
+  // Fetch and render Sector Historical Impact
+  const [news, sectorHistory, events] = await Promise.all([
+    fetchAPI(`news?sector=${encodeURIComponent(sectorName)}&limit=20`),
+    fetchAPI(`sectors?sector=${encodeURIComponent(sectorName)}&limit=1200`),
+    fetchAPI(`sector_events?sector=${encodeURIComponent(sectorName)}`) 
+  ]);
+
+  let feedHtml = `
+    <div style="overflow-x: auto; margin-bottom: 2rem;">
+      <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md);">
+        <thead>
+          <tr style="border-bottom: 1px solid var(--border); color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">
+            <th style="padding: 12px; font-weight: 700;">Date</th>
+            <th style="padding: 12px; font-weight: 700;">Major Historical Event</th>
+            <th style="padding: 12px; font-weight: 700; text-align: right;">Avg Sector Price</th>
+            <th style="padding: 12px; font-weight: 700; text-align: right;">Avg Daily Return</th>
+          </tr>
+        </thead>
+        <tbody>
+  `;
+
+  if (events && events.length > 0) {
+    events.forEach(evt => {
+      let impactPrice = "$" + fmt(evt.avg_close_price);
+      let impactRet = changeSign(evt.avg_daily_return);
+      let retClass = changeClass(evt.avg_daily_return);
+      
+      feedHtml += `
+        <tr style="border-bottom: 1px solid var(--border); transition: var(--transition);">
+          <td style="padding: 12px; font-family: var(--font-mono); color: var(--text-secondary); white-space: nowrap;">${evt.event_date}</td>
+          <td style="padding: 12px; color: var(--text-primary); font-weight: 500;">${evt.title}</td>
+          <td style="padding: 12px; font-family: var(--font-mono); font-weight: 700; text-align: right;">${impactPrice}</td>
+          <td style="padding: 12px; font-family: var(--font-mono); font-weight: 700; text-align: right;" class="${retClass}">${impactRet}</td>
+        </tr>
+      `;
+    });
+  } else {
+    feedHtml += `<tr><td colspan="4" style="padding: 12px; text-align: center; color: var(--text-muted);">No major events found for this timeline.</td></tr>`;
+  }
+
+  feedHtml += `
+        </tbody>
+      </table>
+    </div>
+    
+    <h3 style="margin-bottom: 1rem; font-size: 1.2rem;">Recent Sector News</h3>
+  `;
+
+  if (!news || news.length === 0) {
+    feedHtml += "<div style='color:var(--text-muted);'>No recent news for this sector.</div>";
+  } else {
+    feedHtml += news.map(n => {
+      const sCls = n.sentiment_label === 'positive' ? 'sent-positive' : (n.sentiment_label === 'negative' ? 'sent-negative' : 'sent-neutral');
+      return `
+        <a href="${n.url}" target="_blank" class="news-item" style="padding: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); margin-bottom: 15px; display: block; text-decoration: none; transition: var(--transition);">
+          <div class="news-meta" style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+            <span style="font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; background: rgba(255,255,255,0.1); color: ${n.sentiment_label === 'positive' ? 'var(--accent-green)' : (n.sentiment_label === 'negative' ? 'var(--accent-red)' : 'var(--text-secondary)')};">${n.sentiment_label}</span>
+            <span style="font-size: 0.8rem; color: var(--text-muted); font-family: var(--font-mono);">${n.published_date}</span>
+          </div>
+          <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 8px;">${n.title}</div>
+          <div style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.5;">${n.description || ''}</div>
+        </a>
+      `;
+    }).join("");
+  }
+  
+  $("news-feed").innerHTML = feedHtml;
+}
+
+renderCompanies();
+
+</script>
+</body>
+</html>

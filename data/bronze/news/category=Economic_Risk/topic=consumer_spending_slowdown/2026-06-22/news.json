@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "China’s Consumer Spending Falls for First Time Since Covid - WSJ",
+      "description": "China’s Consumer Spending Falls for First Time Since CovidWSJ China’s Spending Slowdown Deepens as Households Tighten Their BeltsThe New York Times China economy weakens further in May as retail sales post first drop in over three yearsCNBC China's economic i…",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=183909444",
+      "urlToImage": null,
+      "publishedAt": "2026-06-16T09:32:22Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "feedfeeder",
+      "title": "China’s economy shows signs of weakness in May - Financial Times",
+      "description": "China’s economy shows signs of weakness in MayFinancial Times China’s Consumer Spending Falls for First Time Since CovidWSJ China economy weakens further in May as retail sales post first drop in over three yearsCNBC China’s Spending Slowdown Deepens as House…",
+      "url": "https://slashdot.org/firehose.pl?op=view&amp;id=183907354",
+      "urlToImage": null,
+      "publishedAt": "2026-06-16T06:13:14Z",
+      "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+    }
+  ]
+}

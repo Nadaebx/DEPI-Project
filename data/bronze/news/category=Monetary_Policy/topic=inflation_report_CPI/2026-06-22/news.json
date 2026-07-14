@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "GlobeNewswire"
+      },
+      "author": "Chapwood Index",
+      "title": "Chapwood Index 2025 Report Reveals Americans Face Real Cost-of-Living Increases Far Above CPI",
+      "description": "PLANO, Texas, June 16, 2026 (GLOBE NEWSWIRE) -- The latest Chapwood Index findings show that Americans continue to experience cost-of-living increases that dramatically exceed the inflation rates reported by the Consumer Price Index (CPI), raising serious con…",
+      "url": "https://www.globenewswire.com/news-release/2026/06/16/3312979/0/en/Chapwood-Index-2025-Report-Reveals-Americans-Face-Real-Cost-of-Living-Increases-Far-Above-CPI.html",
+      "urlToImage": "https://ml.globenewswire.com/Resource/Download/406ada26-1775-4ee7-b7e4-e020ee814b8b",
+      "publishedAt": "2026-06-16T19:33:00Z",
+      "content": "PLANO, Texas, June 16, 2026 (GLOBE NEWSWIRE) -- The latest Chapwood Index findings show that Americans continue to experience cost-of-living increases that dramatically exceed the inflation rates rep… [+3950 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "breakingthenews.net",
+      "title": "Italy's inflation confirmed at 3.2% in May",
+      "description": "The consumer price index (CPI) grew by 3.2% in Italy in May on a yearly basis, Istat said in its second report on Tuesday. Compared to April, the CPI rose by 0.4%, unchanged from the preliminary relea...",
+      "url": "https://biztoc.com/x/2245955f8f06b670",
+      "urlToImage": "https://biztoc.com/cdn/2245955f8f06b670_s.webp",
+      "publishedAt": "2026-06-16T08:16:31Z",
+      "content": "The consumer price index (CPI) grew by 3.2% in Italy in May on a yearly basis, Istat said in its second report on Tuesday. Compared to April, the CPI rose by 0.4%, unchanged from the preliminary rele… [+69 chars]"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "totalResults": 1,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "OilPrice.com"
+      },
+      "author": "Matthew Smith",
+      "title": "Super El Niño Could Push Colombia Into an Energy Crisis",
+      "description": "Scientists predict 2026 will bring a devastating Super El Niño weather event, with rising temperatures and economically damaging droughts expected. There are fears the climate pattern will hit Colombia especially hard, triggering severe droughts that lower wa…",
+      "url": "https://oilprice.com/Energy/Energy-General/Super-El-Nio-Could-Push-Colombia-Into-an-Energy-Crisis.html",
+      "urlToImage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-07-07_jkcgscvryp.jpg",
+      "publishedAt": "2026-07-07T17:00:00Z",
+      "content": "As AI drives explosive demand…\r\nHess has retired 12.5 million…\r\nThe biggest long-term winners of…\r\nSet us as your preferred Google source\r\nBy Matthew Smith - Jul 07, 2026, 12:00 PM CDTScientists pred… [+7197 chars]"
+    }
+  ]
+}

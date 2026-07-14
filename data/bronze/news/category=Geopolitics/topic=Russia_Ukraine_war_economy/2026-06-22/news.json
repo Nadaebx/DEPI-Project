@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 4,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Globalsecurity.org"
+      },
+      "author": "John Pike",
+      "title": "Putin's 'War Trap' And The Potential Price Of Peace",
+      "description": "An economy fueled by fighting. From TV screens to classrooms, an all-pervading narrative of civilizational confrontation with the West. Thousands of war-scarred soldiers, some of them violent convicts sprung from prison to fight in the bloodiest battles in Uk…",
+      "url": "https://www.globalsecurity.org/wmd/library/news/ukraine/2026/06/ukraine-260619-rferl01.htm",
+      "urlToImage": null,
+      "publishedAt": "2026-06-19T12:00:00Z",
+      "content": "By Steve Gutterman and Alex Raufoglu June 19, 2026\r\nAn economy fueled by fighting. From TV screens to classrooms, an all-pervading narrative of civilizational confrontation with the West. Thousands o… [+7969 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "yahoo.com",
+      "title": "G7 leaders unite in support to Ukraine, agree to add pressure on Russia",
+      "description": "EVIAN-LES-BAINS, France, June 17 (Reuters) - The leaders of the G7 countries said on Wednesday they stand united to support Ukraine, including its territorial integrity, and agreed to increase the pressure on the Russian war economy.\n\"In this context, we will…",
+      "url": "https://biztoc.com/x/4a95abde5a73a3a4",
+      "urlToImage": "https://biztoc.com/cdn/4a95abde5a73a3a4_s.webp",
+      "publishedAt": "2026-06-17T06:11:10Z",
+      "content": "EVIAN-LES-BAINS, France, June 17 (Reuters) - The leaders of the G7 countries said on Wednesday they stand united to support Ukraine, including its territorial integrity, and agreed to increase the pr… [+139 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DW (English)"
+      },
+      "author": "Timothy Jones, Jon Shelton, Roshni Majumdar",
+      "title": "G7: Leaders discuss economy, AI security risks",
+      "description": "The third and final day of the summit will focus on economic growth and digital security. On a Ukraine-focused Tuesday, Trump said he had a \"good\" meeting with Zelenskyy. Follow DW for more. Leaders from the world's top seven industrialized nations (G7) are w…",
+      "url": "https://www.dw.com/en/g7-leaders-discuss-economy-ai-security-risks/live-77556967",
+      "urlToImage": "https://static.dw.com/image/77578517_6.jpg",
+      "publishedAt": "2026-06-17T05:01:00Z",
+      "content": "US President Trump, riding high on news of a potential peace agreement with Iran, announced his intention to focus on ending the war in Ukraine next although he gave little insight as to how he would… [+1838 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DW (English)"
+      },
+      "author": "Roshni Majumdar",
+      "title": "G7 vows new Russia sanctions amid optimism for Ukraine peace",
+      "description": "G7 leaders, such as German Chancellor Merz, are sounding more upbeat about the push for peace in Ukraine. The G7 is looking to hit Russia with new energy sanctions as the Strait of Hormuz is expected to reopen. The leaders of the Group of Seven (G7) vowed to …",
+      "url": "https://www.dw.com/en/g7-vows-new-russia-sanctions-amid-optimism-for-ukraine-peace/a-77583434",
+      "urlToImage": "https://static.dw.com/image/77583542_6.jpg",
+      "publishedAt": "2026-06-17T03:53:00Z",
+      "content": "The leaders of the Group of Seven (G7) vowed to increase pressure on the Russian economy in a statement published on Wednesday\r\nmorning.\r\n\"To support and accelerate this new momentum, we agree to inc… [+4190 chars]"
+    }
+  ]
+}

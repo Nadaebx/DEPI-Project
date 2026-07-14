@@ -1,0 +1,71 @@
+{
+  "status": "ok",
+  "totalResults": 5,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "PRNewswire"
+      },
+      "author": null,
+      "title": "FP Markets: The era of forward guidance coming to an end",
+      "description": "LIMASSOL, Cyprus, July 9, 2026 /PRNewswire/ -- The European Central Bank (ECB) Sintra forum recently took place between 29 June and 1 July, and welcomed several key central banking officials who each steered clear of previewing where interest rates are headed…",
+      "url": "https://www.prnewswire.com/news-releases/fp-markets-the-era-of-forward-guidance-coming-to-an-end-302822054.html",
+      "urlToImage": "https://mmx.prnewswire.com/media/MS1868904/FP-Markets-Logo.jpg?id=OA2757338&p=facebook",
+      "publishedAt": "2026-07-09T15:12:00Z",
+      "content": "LIMASSOL, Cyprus, July 9, 2026 /PRNewswire/ -- The European Central Bank (ECB) Sintra forum recently took place between 29 June and 1 July, and welcomed several key central banking officials who each… [+2637 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Reuters",
+      "title": "Fed minutes show some wanted immediate rate hike as inflation risks persist",
+      "description": "Federal Reserve officials discussed rising inflation at their recent meeting.  Most participants saw scenarios where inflation would fall on its own.  However, nearly all considered rate increases necessary if inflation remained high.  Policymakers also debat…",
+      "url": "https://economictimes.indiatimes.com/news/international/global-trends/fed-minutes-show-some-wanted-immediate-rate-hike-as-inflation-risks-persist/articleshow/132270722.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132270787,width-1200,height-630,imgsize-125146,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-07-08T18:09:13Z",
+      "content": "Concern about high inflation mounted at the U.S. central bank's meeting last month, as officials followed Federal Reserve Chairman Kevin Warsh's lead to a more stripped-down policy statement even ami… [+2065 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Debaroti Adhikary",
+      "title": "Ahead of Market: 10 things that will decide stock market action on Thursday",
+      "description": "Indian equities posted their steepest single-day decline since March as rising crude prices, renewed Middle East tensions and weak global cues triggered broad-based selling. Analysts said geopolitical developments, earnings guidance and central bank decisions…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ahead-of-market-10-things-that-will-decide-stock-market-action-on-thursday/articleshow/132267520.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132267520,width-1200,height-630,imgsize-1573486,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-07-08T15:57:57Z",
+      "content": "The Indian stock market extended its losses on Wednesday, with the Sensex and Nifty plunging over 2% each to log the worst single-day fall since March-end as surging crude oil prices, weak global cue… [+5263 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "theglobeandmail.com",
+      "title": "U.S. Fed minutes due today will offer clues about Warsh’s forward guidance mandate, board divisions",
+      "description": "A critical readout on Wednesday of the first Federal Reserve policy meeting overseen by Chair Kevin Warsh may offer greater insight into the “family fight” the new central bank leader said unfolded over two days last month as officials opted to leave interest…",
+      "url": "https://biztoc.com/x/142ddfaa36b96be7",
+      "urlToImage": "https://biztoc.com/cdn/142ddfaa36b96be7_s.webp",
+      "publishedAt": "2026-07-08T11:24:51Z",
+      "content": "A critical readout on Wednesday of the first Federal Reserve policy meeting overseen by Chair Kevin Warsh may offer greater insight into the family fight the new central bank leader said unfolded ove… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Realinvestmentadvice.com"
+      },
+      "author": "RIA Team",
+      "title": "Is Global Liquidity Peaking?",
+      "description": "Michael Howell, founder of CrossBorder Capital, is one of the most followed global liquidity analysts. Howell's Global Liquidity Index (GLI) often tracks closely to a 65-month sine-wave cycle that has tracked liquidity conditions well since 1965. As we share …",
+      "url": "https://realinvestmentadvice.com/resources/blog/is-global-liquidity-peaking/",
+      "urlToImage": "https://realinvestmentadvice.com/wp-content/uploads/2024/04/730_x_410_Daily_Market_Commentary_Header.png",
+      "publishedAt": "2026-07-08T09:41:00Z",
+      "content": "Michael Howell, founder of CrossBorder Capital, is one of the most followed global liquidity analysts. Howell’s Global Liquidity Index (GLI) often tracks closely to a 65-month sine-wave cycle that ha… [+5682 chars]"
+    }
+  ]
+}

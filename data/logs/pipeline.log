@@ -1,0 +1,169 @@
+2026-06-22 14:39:25,573 | INFO | ============================================================
+2026-06-22 14:39:25,574 | INFO | STOCK MARKET DATA PIPELINE — 2026-06-22 14:39:25
+2026-06-22 14:39:25,575 | INFO | Steps to run: ['extract', 'transform', 'load']
+2026-06-22 14:39:25,575 | INFO | ============================================================
+2026-06-22 14:39:25,575 | INFO | 
+========================================
+2026-06-22 14:39:25,575 | INFO | PHASE: EXTRACT
+2026-06-22 14:39:25,575 | INFO | ========================================
+2026-06-22 14:39:25,575 | INFO |   ▶ Running: Yahoo Finance (scripts/extract/yahoo_finance.py)
+2026-06-22 14:40:04,112 | INFO |   ✅ Yahoo Finance — DONE (38s)
+2026-06-22 14:40:04,112 | INFO |   ▶ Running: NewsAPI (scripts/extract/news_api.py)
+2026-06-22 14:40:34,778 | INFO |   ✅ NewsAPI — DONE (30s)
+2026-06-22 14:40:34,779 | INFO | 
+========================================
+2026-06-22 14:40:34,779 | INFO | PHASE: TRANSFORM
+2026-06-22 14:40:34,779 | INFO | ========================================
+2026-06-22 14:40:34,779 | INFO |   ▶ Running: Clean Stocks (scripts/transform/clean_stock.py)
+2026-06-22 14:40:36,681 | INFO |   ✅ Clean Stocks — DONE (1s)
+2026-06-22 14:40:36,681 | INFO |   ▶ Running: Clean News (scripts/transform/clean_news.py)
+2026-06-22 14:40:38,104 | INFO |   ✅ Clean News — DONE (1s)
+2026-06-22 14:40:38,104 | INFO |   ▶ Running: Company Info (scripts/transform/company_info.py)
+2026-06-22 14:40:39,077 | INFO |   ✅ Company Info — DONE (0s)
+2026-06-22 14:40:39,079 | INFO | 
+========================================
+2026-06-22 14:40:39,079 | INFO | PHASE: LOAD
+2026-06-22 14:40:39,079 | INFO | ========================================
+2026-06-22 14:40:39,079 | INFO |   ▶ Running: Load SQLite (scripts/load/load_sqlite.py)
+2026-06-22 14:40:39,838 | INFO |   ✅ Load SQLite — DONE (0s)
+2026-06-22 14:40:39,839 | INFO | 
+============================================================
+2026-06-22 14:40:39,839 | INFO | PIPELINE COMPLETE — ✅ 6 succeeded | ❌ 0 failed
+2026-06-22 14:40:39,839 | INFO | ============================================================
+2026-06-22 14:40:39,839 | INFO | 🎉 All steps completed successfully!
+2026-06-22 14:40:39,840 | INFO | 👉 Start the dashboard API: python scripts/serve_api.py
+2026-07-14 11:51:20,754 | INFO | ============================================================
+2026-07-14 11:51:20,755 | INFO | STOCK MARKET DATA PIPELINE — 2026-07-14 11:51:20
+2026-07-14 11:51:20,755 | INFO | Steps to run: ['extract', 'transform', 'load']
+2026-07-14 11:51:20,755 | INFO | ============================================================
+2026-07-14 11:51:20,755 | INFO | 
+========================================
+2026-07-14 11:51:20,756 | INFO | PHASE: EXTRACT
+2026-07-14 11:51:20,756 | INFO | ========================================
+2026-07-14 11:51:20,756 | INFO |   ▶ Running: Yahoo Finance (scripts/extract/yahoo_finance.py)
+2026-07-14 11:51:51,799 | INFO |   ✅ Yahoo Finance — DONE (31s)
+2026-07-14 11:51:51,799 | INFO |   ▶ Running: NewsAPI (scripts/extract/news_api.py)
+2026-07-14 11:52:16,790 | INFO |   ✅ NewsAPI — DONE (24s)
+2026-07-14 11:52:16,791 | INFO | 
+========================================
+2026-07-14 11:52:16,791 | INFO | PHASE: TRANSFORM
+2026-07-14 11:52:16,791 | INFO | ========================================
+2026-07-14 11:52:16,791 | INFO |   ▶ Running: Clean Stocks (scripts/transform/clean_stock.py)
+2026-07-14 11:52:18,557 | INFO |   ✅ Clean Stocks — DONE (1s)
+2026-07-14 11:52:18,558 | INFO |   ▶ Running: Clean News (scripts/transform/clean_news.py)
+2026-07-14 11:52:19,854 | INFO |   ✅ Clean News — DONE (1s)
+2026-07-14 11:52:19,854 | INFO |   ▶ Running: Company Info (scripts/transform/company_info.py)
+2026-07-14 11:52:20,898 | INFO |   ✅ Company Info — DONE (1s)
+2026-07-14 11:52:20,898 | INFO | 
+========================================
+2026-07-14 11:52:20,899 | INFO | PHASE: LOAD
+2026-07-14 11:52:20,899 | INFO | ========================================
+2026-07-14 11:52:20,900 | INFO |   ▶ Running: Load SQLite (scripts/load/load_sqlite.py)
+2026-07-14 11:52:22,971 | INFO |   ✅ Load SQLite — DONE (2s)
+2026-07-14 11:52:22,972 | INFO | 
+============================================================
+2026-07-14 11:52:22,972 | INFO | PIPELINE COMPLETE — ✅ 6 succeeded | ❌ 0 failed
+2026-07-14 11:52:22,972 | INFO | ============================================================
+2026-07-14 11:52:22,973 | INFO | 🎉 All steps completed successfully!
+2026-07-14 11:52:22,973 | INFO | 👉 Start the dashboard API: python scripts/serve_api.py
+2026-07-14 11:52:28,276 | INFO | ============================================================
+2026-07-14 11:52:28,276 | INFO | STOCK MARKET DATA PIPELINE — 2026-07-14 11:52:28
+2026-07-14 11:52:28,278 | INFO | Steps to run: ['extract', 'transform', 'load']
+2026-07-14 11:52:28,278 | INFO | ============================================================
+2026-07-14 11:52:28,278 | INFO | 
+========================================
+2026-07-14 11:52:28,278 | INFO | PHASE: EXTRACT
+2026-07-14 11:52:28,279 | INFO | ========================================
+2026-07-14 11:52:28,279 | INFO |   ▶ Running: Yahoo Finance (scripts/extract/yahoo_finance.py)
+2026-07-14 11:52:28,438 | ERROR |   ❌ Yahoo Finance — FAILED (exit code 1)
+2026-07-14 11:52:28,439 | INFO |   ▶ Running: NewsAPI (scripts/extract/news_api.py)
+2026-07-14 11:52:28,594 | ERROR |   ❌ NewsAPI — FAILED (exit code 1)
+2026-07-14 11:52:28,594 | INFO | 
+========================================
+2026-07-14 11:52:28,594 | INFO | PHASE: TRANSFORM
+2026-07-14 11:52:28,595 | INFO | ========================================
+2026-07-14 11:52:28,595 | INFO |   ▶ Running: Clean Stocks (scripts/transform/clean_stock.py)
+2026-07-14 11:52:28,746 | ERROR |   ❌ Clean Stocks — FAILED (exit code 1)
+2026-07-14 11:52:28,747 | INFO |   ▶ Running: Clean News (scripts/transform/clean_news.py)
+2026-07-14 11:52:28,911 | ERROR |   ❌ Clean News — FAILED (exit code 1)
+2026-07-14 11:52:28,911 | INFO |   ▶ Running: Company Info (scripts/transform/company_info.py)
+2026-07-14 11:52:29,071 | ERROR |   ❌ Company Info — FAILED (exit code 1)
+2026-07-14 11:52:29,072 | INFO | 
+========================================
+2026-07-14 11:52:29,072 | INFO | PHASE: LOAD
+2026-07-14 11:52:29,072 | INFO | ========================================
+2026-07-14 11:52:29,072 | INFO |   ▶ Running: Load SQLite (scripts/load/load_sqlite.py)
+2026-07-14 11:52:29,253 | ERROR |   ❌ Load SQLite — FAILED (exit code 1)
+2026-07-14 11:52:29,253 | INFO | 
+============================================================
+2026-07-14 11:52:29,253 | INFO | PIPELINE COMPLETE — ✅ 0 succeeded | ❌ 6 failed
+2026-07-14 11:52:29,254 | INFO | ============================================================
+2026-07-14 11:52:29,254 | WARNING | ⚠️  Some steps failed — check logs in data/logs/
+2026-07-14 11:53:20,230 | INFO | ============================================================
+2026-07-14 11:53:20,230 | INFO | STOCK MARKET DATA PIPELINE — 2026-07-14 11:53:20
+2026-07-14 11:53:20,230 | INFO | Steps to run: ['extract', 'transform', 'load']
+2026-07-14 11:53:20,230 | INFO | ============================================================
+2026-07-14 11:53:20,230 | INFO | 
+========================================
+2026-07-14 11:53:20,231 | INFO | PHASE: EXTRACT
+2026-07-14 11:53:20,231 | INFO | ========================================
+2026-07-14 11:53:20,231 | INFO |   ▶ Running: Yahoo Finance (scripts/extract/yahoo_finance.py)
+2026-07-14 11:53:45,243 | INFO |   ✅ Yahoo Finance — DONE (24s)
+2026-07-14 11:53:45,245 | INFO |   ▶ Running: NewsAPI (scripts/extract/news_api.py)
+2026-07-14 11:53:55,067 | INFO | ============================================================
+2026-07-14 11:53:55,067 | INFO | STOCK MARKET DATA PIPELINE — 2026-07-14 11:53:55
+2026-07-14 11:53:55,068 | INFO | Steps to run: ['extract', 'transform', 'load']
+2026-07-14 11:53:55,068 | INFO | ============================================================
+2026-07-14 11:53:55,068 | INFO | 
+========================================
+2026-07-14 11:53:55,068 | INFO | PHASE: EXTRACT
+2026-07-14 11:53:55,068 | INFO | ========================================
+2026-07-14 11:53:55,068 | INFO |   ▶ Running: Yahoo Finance (scripts/extract/yahoo_finance.py)
+2026-07-14 11:54:07,492 | INFO |   ✅ NewsAPI — DONE (22s)
+2026-07-14 11:54:07,494 | INFO | 
+========================================
+2026-07-14 11:54:07,494 | INFO | PHASE: TRANSFORM
+2026-07-14 11:54:07,494 | INFO | ========================================
+2026-07-14 11:54:07,494 | INFO |   ▶ Running: Clean Stocks (scripts/transform/clean_stock.py)
+2026-07-14 11:54:08,531 | INFO |   ✅ Clean Stocks — DONE (1s)
+2026-07-14 11:54:08,531 | INFO |   ▶ Running: Clean News (scripts/transform/clean_news.py)
+2026-07-14 11:54:09,698 | INFO |   ✅ Clean News — DONE (1s)
+2026-07-14 11:54:09,699 | INFO |   ▶ Running: Company Info (scripts/transform/company_info.py)
+2026-07-14 11:54:10,598 | INFO |   ✅ Company Info — DONE (0s)
+2026-07-14 11:54:10,599 | INFO | 
+========================================
+2026-07-14 11:54:10,599 | INFO | PHASE: LOAD
+2026-07-14 11:54:10,599 | INFO | ========================================
+2026-07-14 11:54:10,599 | INFO |   ▶ Running: Load SQLite (scripts/load/load_sqlite.py)
+2026-07-14 11:54:11,783 | INFO |   ✅ Load SQLite — DONE (1s)
+2026-07-14 11:54:11,785 | INFO | 
+============================================================
+2026-07-14 11:54:11,785 | INFO | PIPELINE COMPLETE — ✅ 6 succeeded | ❌ 0 failed
+2026-07-14 11:54:11,787 | INFO | ============================================================
+2026-07-14 11:54:11,787 | INFO | 🎉 All steps completed successfully!
+2026-07-14 11:54:11,788 | INFO | 👉 Start the dashboard API: python scripts/serve_api.py
+2026-07-14 11:54:19,080 | INFO |   ✅ Yahoo Finance — DONE (24s)
+2026-07-14 11:54:19,080 | INFO |   ▶ Running: NewsAPI (scripts/extract/news_api.py)
+2026-07-14 11:54:41,547 | INFO |   ✅ NewsAPI — DONE (22s)
+2026-07-14 11:54:41,547 | INFO | 
+========================================
+2026-07-14 11:54:41,547 | INFO | PHASE: TRANSFORM
+2026-07-14 11:54:41,547 | INFO | ========================================
+2026-07-14 11:54:41,548 | INFO |   ▶ Running: Clean Stocks (scripts/transform/clean_stock.py)
+2026-07-14 11:54:42,467 | INFO |   ✅ Clean Stocks — DONE (0s)
+2026-07-14 11:54:42,467 | INFO |   ▶ Running: Clean News (scripts/transform/clean_news.py)
+2026-07-14 11:54:43,453 | INFO |   ✅ Clean News — DONE (0s)
+2026-07-14 11:54:43,454 | INFO |   ▶ Running: Company Info (scripts/transform/company_info.py)
+2026-07-14 11:54:44,156 | INFO |   ✅ Company Info — DONE (0s)
+2026-07-14 11:54:44,156 | INFO | 
+========================================
+2026-07-14 11:54:44,156 | INFO | PHASE: LOAD
+2026-07-14 11:54:44,156 | INFO | ========================================
+2026-07-14 11:54:44,156 | INFO |   ▶ Running: Load SQLite (scripts/load/load_sqlite.py)
+2026-07-14 11:54:45,151 | INFO |   ✅ Load SQLite — DONE (0s)
+2026-07-14 11:54:45,152 | INFO | 
+============================================================
+2026-07-14 11:54:45,152 | INFO | PIPELINE COMPLETE — ✅ 6 succeeded | ❌ 0 failed
+2026-07-14 11:54:45,152 | INFO | ============================================================
+2026-07-14 11:54:45,152 | INFO | 🎉 All steps completed successfully!
+2026-07-14 11:54:45,152 | INFO | 👉 Start the dashboard API: python scripts/serve_api.py

@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Elliott Negin, Common Dreams",
+      "title": "Trump's desperate to distract America with communist fear mongering",
+      "description": "President Donald Trump is a desperate man. With the midterms on the horizon and his approval ratings under water, he doesn’t want to talk about affordability. Nor does he want to talk about his war with Iran. And he certainly doesn’t want to talk about Jeffre…",
+      "url": "https://www.rawstory.com/trump-communism-2677206551/",
+      "urlToImage": "https://www.rawstory.com/media-library/donald-trump-in-iowa.jpg?id=61145907&width=1200&height=600&coordinates=0%2C458%2C0%2C459",
+      "publishedAt": "2026-07-11T15:43:10Z",
+      "content": "President Donald Trump is a desperate man. With the midterms on the horizon and his approval ratings under water, he doesnt want to talk about affordability. Nor does he want to talk about his war wi… [+7379 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Common Dreams"
+      },
+      "author": "Elliott Negin",
+      "title": "Trump Is Desperately Dusting Off the Cold War Playbook",
+      "description": "President Donald Trump is a desperate man. With the midterms on the horizon and his approval ratings under water, he doesn’t want to talk about affordability. Nor does he want to talk about his war with Iran. And he certainly doesn’t want to talk about Jeffre…",
+      "url": "https://www.commondreams.org/opinion/trump-cold-war-playbook",
+      "urlToImage": "https://www.commondreams.org/media-library/image.jpg?id=67096398&width=1200&height=600&coordinates=0%2C417%2C0%2C417",
+      "publishedAt": "2026-07-11T12:17:01Z",
+      "content": "President Donald Trump is a desperate man. With the midterms on the horizon and his approval ratings under water, he doesnt want to talk about affordability. Nor does he want to talk about his war wi… [+7489 chars]"
+    }
+  ]
+}

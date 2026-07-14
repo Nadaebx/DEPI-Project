@@ -1,0 +1,4 @@
+2026-07-14 12:06:57,054 | INFO | === STARTING Historical Stock Silver Transform ===
+2026-07-14 12:06:57,587 | INFO | Loaded 310122 rows from historical dataset.
+2026-07-14 12:06:57,634 | INFO | Filtered down to 54431 rows matching tracked tickers.
+2026-07-14 12:06:57,843 | INFO | === DONE: 53873 rows saved to data\silver\historical_stock_prices.parquet ===

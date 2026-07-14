@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Realinvestmentadvice.com"
+      },
+      "author": "Lance Roberts",
+      "title": "AI Capex Risk Cuts Both Ways In The American Economy",
+      "description": "Just over a year ago, I made the case that the deficit narrative would find its cure in artificial intelligence. Goldman Sachs has since published research that, on first reading, appears to refute. It isn't. But after more than thirty years of watching capex…",
+      "url": "https://realinvestmentadvice.com/resources/blog/ai-capex-risk-cuts-both-ways-in-the-american-economy/",
+      "urlToImage": "https://realinvestmentadvice.com/wp-content/uploads/2026/07/AI-Capex-Spending-e1782048362249.png",
+      "publishedAt": "2026-07-10T09:21:00Z",
+      "content": "Just over a year ago, I made the case that the deficit narrative would find its cure in artificial intelligence. Goldman Sachs has since published research that, on first reading, appears to refute. … [+11177 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Cisa.gov"
+      },
+      "author": "CISA",
+      "title": "Siemens SINEC OS",
+      "description": "View CSAF\nSummary\nSINEC OS before V4.0 contains multiple vulnerabilities. Siemens has released a new version for RUGGEDCOM RST2428P and recommends to update to the latest version.\nThe following versions of Siemens SINEC OS are affected:\n<ul>\n<li>RUGGEDCOM RST…",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-188-05",
+      "urlToImage": null,
+      "publishedAt": "2026-07-07T12:00:00Z",
+      "content": "View CSAF\r\nSummary\r\nSINEC OS before V4.0 contains multiple vulnerabilities. Siemens has released a new version for RUGGEDCOM RST2428P and recommends to update to the latest version.\r\nThe following ve… [+92400 chars]"
+    }
+  ]
+}

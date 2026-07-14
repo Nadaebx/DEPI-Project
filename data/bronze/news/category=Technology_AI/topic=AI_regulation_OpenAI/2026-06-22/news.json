@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "EditorDavid",
+      "title": "New Super PAC Aims to Rally Tech Workers to Help Limit AI: 'the Guardrails Alliance'",
+      "description": "\"A grassroots movement is forming among everyday tech workers who are demanding their companies develop and deploy AI responsibly,\" reports TechCrunch. \n\nHoping to leverage that discontent is a new super PAC called the Guardrails Alliance. The New York Times …",
+      "url": "https://politics.slashdot.org/story/26/06/21/0536219/new-super-pac-aims-to-rally-tech-workers-to-help-limit-ai-the-guardrails-alliance",
+      "urlToImage": "https://a.fsdn.com/sd/topics/ai_64.png",
+      "publishedAt": "2026-06-21T11:34:00Z",
+      "content": "\"A grassroots movement is forming among everyday tech workers who are demanding their companies develop and deploy AI responsibly,\" reports TechCrunch.Hoping to leverage that discontent is a new supe… [+2396 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Thenation.com"
+      },
+      "author": "John Nichols",
+      "title": "How a New York Primary Wound Up at the Center of the AI Storm",
+      "description": "Politics\n \n \n / \n June 19, 2026\n \r\n\n \nHow a New York Primary Wound Up at the Center of the AI Storm \r\n\n\n\nAlex Bores is engulfed in a brutal (and super-expensive) battle over how technology will change work, life, and society.\r\n\n\n\r\n\n \n \n John Nichols \r\n\n \n \n S…",
+      "url": "https://www.thenation.com/?post_type=article&p=601758",
+      "urlToImage": "https://www.thenation.com/wp-content/uploads/2026/06/AP26167523020203.jpg",
+      "publishedAt": "2026-06-19T00:00:00Z",
+      "content": "Alex Bores is engulfed in a brutal (and super-expensive) battle over how technology will change work, life, and society.\r\nAd Policy\r\nAlex Bores, democratic candidate in New Yorks 12th Congressional D… [+16279 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "AFP",
+      "title": "OpenAI chief tells G7 to 'not cede responsibilities' to AI giants",
+      "description": "At the G7 summit, OpenAI's Sam Altman implored global leaders to take charge of artificial intelligence regulation. He champions the idea that it should be the people, not tech companies, who determine how this transformative technology is utilized.",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-chief-tells-g7-to-not-cede-responsibilities-to-ai-giants/articleshow/131807107.cms",
+      "urlToImage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-112426,resizemode-75,msid-131807107/tech/artificial-intelligence/openai-chief-tells-g7-to-not-cede-responsibilities-to-ai-giants.jpg",
+      "publishedAt": "2026-06-17T16:56:40Z",
+      "content": "OpenAI chief executive Sam Altman urged world leaders at the G7 summit on Wednesday not to surrender control over artificial intelligence to the companies building it, calling on governments to set g… [+2138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "seattlepi.com"
+      },
+      "author": "By MATT BROWN, ANTHONY IZAGUIRRE and NICHOLAS RICCARDI, Associated Press",
+      "title": "A New York House primary has become an AI industry family feud with millions in corporate spending",
+      "description": "New York Democratic Assemblyman Alex Bores is running for Congress, and the tech industry is deeply involved. A political group funded by OpenAI investors has spent more than $7 million on ads against Bores. The group opposes Bores' AI regulation efforts. How…",
+      "url": "https://www.seattlepi.com/news/politics/article/a-new-york-house-primary-has-become-an-ai-22309114.php",
+      "urlToImage": null,
+      "publishedAt": "2026-06-17T11:37:49Z",
+      "content": "A required part of this site couldnt load. This may be due to a browser\r\n extension, network issues, or browser settings. Please check your\r\n connection, disable any ad blockers, or try using a diffe… [+12 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "youtube.com",
+      "title": "Anthropic Restricts Mythos After US Order",
+      "description": "Anthropic has shut off access to its most advanced AI models after a Trump administration order citing national security concerns. The move could set a major precedent for AI regulation, with implications for OpenAI, Google, Meta and beyond.\n--------\nSubscrib…",
+      "url": "https://biztoc.com/x/ba5afb59db6211ab",
+      "urlToImage": "https://biztoc.com/cdn/ba5afb59db6211ab_s.webp",
+      "publishedAt": "2026-06-15T07:53:13Z",
+      "content": "Anthropic has shut off access to its most advanced AI models after a Trump administration order citing national security concerns. The move could set a major precedent for AI regulation, with implica… [+140 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Twit.tv"
+      },
+      "author": "TWiT",
+      "title": "TWiT 1088: Model Not Available - Anthropic's Fable Shutdown & Apple's Siri Update",
+      "description": "The US government abruptly forced Anthropic to pull its most advanced AI model offline after fears it was simply too powerful to be safe. Hear the real story behind the sudden shutdown that rocked the tech world—and what it reveals about the uneasy alliance b…",
+      "url": "https://twit.tv/shows/this-week-in-tech/episodes/1088",
+      "urlToImage": "https://elroy.twit.tv/sites/default/files/images/episodes/2026/06/861772/hero/TWIT1088_thumbnail.jpg",
+      "publishedAt": "2026-06-15T02:23:55Z",
+      "content": "The US government abruptly forced Anthropic to pull its most advanced AI model offline after fears it was simply too powerful to be safe. Hear the real story behind the sudden shutdown that rocked th… [+1456 chars]"
+    }
+  ]
+}

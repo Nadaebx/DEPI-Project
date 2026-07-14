@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "totalResults": 1,
+  "articles": [
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "ET Online",
+      "title": "Tech's brutal layoffs continue and India alone losing up to 35,000 jobs",
+      "description": "Global technology layoffs are resurfacing in 2026, driven by artificial intelligence adoption. Companies are restructuring teams and automating tasks, even while reporting strong revenues. India's IT sector faces potential job losses as companies redesign the…",
+      "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/techs-brutal-layoffs-continue-and-india-alone-losing-up-to-35000-jobs/articleshow/132282955.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132282955,width-1200,height-630,imgsize-23506,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-07-09T10:07:31Z",
+      "content": "The global technology layoff wave is back in 2026, but unlike the post-pandemic job cuts of the past few years, this one is looking very different.The trigger is no longer slowing demand or over-hiri… [+6530 chars]"
+    }
+  ]
+}

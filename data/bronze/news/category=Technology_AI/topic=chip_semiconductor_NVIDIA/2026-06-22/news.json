@@ -1,0 +1,97 @@
+{
+  "status": "ok",
+  "totalResults": 7,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Moneycontrol"
+      },
+      "author": "Bloomberg",
+      "title": "US tells ASML it’s concerned China may have top chip tool",
+      "description": "EUV systems are used by firms such as Taiwan Semiconductor Manufacturing Co. to manufacture processors for the likes of Nvidia Corp. and Apple Inc., and ASML has never been allowed to ship them to China because of curbs imposed during the first Trump administ…",
+      "url": "https://www.moneycontrol.com/news/business/us-tells-asml-it-s-concerned-china-may-have-top-chip-tool-13953534.html",
+      "urlToImage": "https://images.moneycontrol.com/static-mcnews/2026/06/20260608012119_SK-Hynix-AI-Chip-Bloomberg.jpg",
+      "publishedAt": "2026-06-19T01:40:04Z",
+      "content": "Dutch chip-equipment giant ASML Holding NV is contending with its biggest challenge yet under the Trump administration: In a series of recent meetings, Commerce Secretary Howard Lutnick outlined conc… [+9903 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "benzinga.com",
+      "title": "After Nvidia And Tesla, Trump Confirms Apple Has Agreed To Build Chips With Intel Amid US Manufacturing Push: 'When Was The Last Time...'",
+      "description": "President Donald Trump said that the U.S. lost semiconductor manufacturing to Taiwan and other countries and lauded his efforts to bring chip production back to America.\nTrump took to Truth Social early Thursday and highlighted the partnerships he facilitated…",
+      "url": "https://biztoc.com/x/9d9ab907619b708e",
+      "urlToImage": "https://biztoc.com/cdn/9d9ab907619b708e_s.webp",
+      "publishedAt": "2026-06-18T08:21:35Z",
+      "content": "President Donald Trump said that the U.S. lost semiconductor manufacturing to Taiwan and other countries and lauded his efforts to bring chip production back to America.Trump took to Truth Social ear… [+143 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNA"
+      },
+      "author": null,
+      "title": "Nvidia supplier SK Hynix ships samples of next-generation chips to major customers",
+      "description": "SEOUL, June 18 : SK Hynix said on Thursday it has shipped samples of its latest high-bandwidth memory (HBM) chips to major customers, as the South Korean chipmaker seeks to strengthen its position in the fast-growing AI semiconductor market.The next-generatio…",
+      "url": "https://www.channelnewsasia.com/business/nvidia-supplier-sk-hynix-ships-samples-next-generation-chips-major-customers-6191686",
+      "urlToImage": "https://dam.mediacorp.sg/image/upload/s--LMXOujz5--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-06-17T233509Z_2_LYNXMPEM5G1XQ_RTROPTP_3_SK-HYNIX-RESULTS.JPG?itok=ISpt1GZY",
+      "publishedAt": "2026-06-17T23:33:41Z",
+      "content": "SEOUL, June 18 : SK Hynix said on Thursday it has shipped samples of its latest high-bandwidth memory (HBM) chips to major customers, as the South Korean chipmaker seeks to strengthen its position in… [+469 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "finance.yahoo.com",
+      "title": "Stock Market Today, June 17: Marvell Rises as AI Bookings Build on Nvidia-Linked Momentum",
+      "description": "Marvell Technology (NASDAQ:MRVL), a data infrastructure semiconductor provider, closed at $289.54, up 3.90%. Premarket comments from Nvidia's CEO and a new $2 billion AI chip alliance lifted the stock, while investors are watching AI bookings and data-center …",
+      "url": "https://biztoc.com/x/3de7202b4a7e6c21",
+      "urlToImage": "https://biztoc.com/cdn/3de7202b4a7e6c21_s.webp",
+      "publishedAt": "2026-06-17T23:02:11Z",
+      "content": "Marvell Technology (NASDAQ:MRVL), a data infrastructure semiconductor provider, closed at $289.54, up 3.90%. Premarket comments from Nvidia's CEO and a new $2 billion AI chip alliance lifted the stoc… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "SamMobile"
+      },
+      "author": "Asif Iqbal Shaik",
+      "title": "AMD, Google, and Nvidia could get some of their chips made by Samsung",
+      "description": "Samsung is one of the few companies in the world capable of manufacturing semiconductor chips on advanced process nodes (5nm and below). As global chip manufacturing capacity remains constrained, several companies, including AMD, Google, and Nvidia, are repor…",
+      "url": "https://www.sammobile.com/news/amd-google-byd-nvidia-chips-made-samsung-future/",
+      "urlToImage": "https://www.sammobile.com/wp-content/uploads/2026/03/AMD-CEO-Lisa-Su-Sign-Memorandum-Of-Agreement-Samsung-HBM4-Chips-AI-GPUs-1200x675.jpg",
+      "publishedAt": "2026-06-17T06:14:14Z",
+      "content": "Samsung is one of the few companies in the world capable of manufacturing semiconductor chips on advanced process nodes (5nm and below). As global chip manufacturing capacity remains constrained, sev… [+2529 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Apple's 2028 iPhones to Use 1.4nm A22 Pro Chips",
+      "description": "Apple will transition from 2-nanometer chips to 1.4-nanometer chips with the high-end 2028 iPhone models, reports Bloomberg. Chip supplier Taiwan Semiconductor Manufacturing Co. (TSMC) will make the majority of Apple's A22 Pro chips, but Apple is also conside…",
+      "url": "https://www.macrumors.com/2026/06/16/2028-iphones-a22-pro-chips/",
+      "urlToImage": "https://images.macrumors.com/t/ERXbALqGfy0lkvWipEq15WE1xic=/1600x/article-new/2023/11/apple-silicon-1-feature.jpg",
+      "publishedAt": "2026-06-16T17:03:42Z",
+      "content": "Apple will transition from 2-nanometer chips to 1.4-nanometer chips with the high-end 2028 iPhone models, reports Bloomberg. Chip supplier Taiwan Semiconductor Manufacturing Co. (TSMC) will make the … [+1796 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Editorial Team",
+      "title": "ByteDance in talks to acquire AI chips from Iluvatar CoreX in push away from Nvidia",
+      "description": "ByteDance's diversification in AI chip sourcing highlights China's strategic shift towards semiconductor self-reliance amid global tensions.\nThe post ByteDance in talks to acquire AI chips from Iluvatar CoreX in push away from Nvidia appeared first on Crypto …",
+      "url": "https://cryptobriefing.com/bytedance-iluvatar-corex-ai-chips/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/06/14233601/chinese-computing-solutions-major-iluvatar-corex-bags-186m-l-800x420.jpeg",
+      "publishedAt": "2026-06-15T03:36:08Z",
+      "content": "TikTok's parent company is negotiating to buy at least 50,000 AI inference GPUs from the Shanghai-based chipmaker as US export controls reshape the semiconductor supply chain ByteDance is negotiating… [+1581 chars]"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 4,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "The New Republic"
+      },
+      "author": "Paolo Natali",
+      "title": "Who Should Own the Robots?",
+      "description": "In late February,\nAndrej Karpathy, a founding member of OpenAI who has since left the\norganization, posted on X that something had broken in the\nway software gets made. “It is hard to communicate how much programming has\nchanged due to AI in the last 2 months…",
+      "url": "https://newrepublic.com/article/212389/ai-workers-ownership-union-organizing",
+      "urlToImage": "https://images.newrepublic.com/09968bcb0281435c9e082a77f003d328bd4d0797.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+      "publishedAt": "2026-07-12T10:00:00Z",
+      "content": "If this\r\ndisplacement concentrates wealth and power in the hands of whoever owns the AI,\r\nleaving everyone else high and dry and potentially jobless, why have the\r\nworkers themselves stayed so quiet,… [+2369 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Estefano Gomez",
+      "title": "OpenAI unveils national security principles amid $200M Pentagon contract",
+      "description": "OpenAI's defense collaboration may accelerate AI regulation, impacting tech governance and prompting increased scrutiny of AI technologies.\nThe post OpenAI unveils national security principles amid $200M Pentagon contract appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/openai-unveils-national-security-principles-amid-200m-pentagon-contract/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/07/08164145/openai-logo-symbol-meaning-history-png-brand-2-1-800x420.png",
+      "publishedAt": "2026-07-08T20:41:46Z",
+      "content": "OpenAI has announced the publication of its national security principles, coinciding with its expanded collaboration with the U.S. government and allied nations in critical defense sectors. This deve… [+1359 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "DW (English)"
+      },
+      "author": "Isaac Holmberg",
+      "title": "OpenAI to launch 'strongest model yet' after delay",
+      "description": "OpenAI is set to release its most powerful AI model series yet. The rollout was previously postponed after the US government raised concerns over potential cybersecurity risks. OpenAI is set to roll out its GPT-5.6 AI model series on Thursday, weeks after pos…",
+      "url": "https://www.dw.com/en/openai-to-launch-strongest-model-yet-after-delay/a-77874307",
+      "urlToImage": "https://static.dw.com/image/77261427_6.jpg",
+      "publishedAt": "2026-07-08T10:03:00Z",
+      "content": "OpenAI is set to roll out its GPT-5.6 AI model series on Thursday, weeks after postponing the launch in June as US officials reviewed potential security risks.\r\nAccording to Axios, the White House ha… [+2512 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Crypto Briefing"
+      },
+      "author": "Editorial Team",
+      "title": "OpenAI offers the US government a 5% stake worth $42.6 billion, and crypto markets are already feeling the ripple effects",
+      "description": "OpenAI's government stake offer may set a precedent for tech-regulation synergy, impacting market dynamics and future AI policy frameworks.\nThe post OpenAI offers the US government a 5% stake worth $42.6 billion, and crypto markets are already feeling the rip…",
+      "url": "https://cryptobriefing.com/openai-government-stake-regulation-crypto/",
+      "urlToImage": "https://static.cryptobriefing.com/wp-content/uploads/2026/07/07120428/openai-headquarters-800x420.jpeg",
+      "publishedAt": "2026-07-07T16:04:37Z",
+      "content": "Sam Altman's company is voluntarily inviting regulation and taxation in a move that could reshape how AI firms interact with Washington, while Solana-based proxy tokens take a beating. OpenAI is doin… [+1513 chars]"
+    }
+  ]
+}

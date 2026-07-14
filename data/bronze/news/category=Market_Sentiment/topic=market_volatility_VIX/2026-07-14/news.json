@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Veer Sharma",
+      "title": "F&O Talk: Mid, smallcaps to continue outperformance as Q1 begins, says Sudeep Shah; outlines Kalyan Jewellers, TCS strategy",
+      "description": "Indian stock markets saw significant gains on Friday, with Sensex and Nifty rising over one percent. Strong earnings from TCS and positive global sentiment boosted investor confidence. The Nifty IT index showed a sharp rally after TCS's earnings announcement.…",
+      "url": "https://economictimes.indiatimes.com/markets/expert-view/fo-talk-mid-smallcaps-to-continue-outperformance-as-q1-begins-says-sudeep-shah-outlines-kalyan-jewellers-tcs-strategy/articleshow/132326016.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132326026,width-1200,height-630,imgsize-229140,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-07-11T06:46:22Z",
+      "content": "The Indian stock market recorded strong gains on Friday, with the Sensex and Nifty rising more than 1% each as in-line earnings from IT heavyweight TCS, positive global cues and other factors boosted… [+9005 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "marketwatch.com",
+      "title": "Why a hidden divergence between the VIX and Nasdaq volatility has the smart money on edge",
+      "description": "Traders are completely enthralled by the bull market — but surging Nasdaq volatility suggests it is time to hedge.",
+      "url": "https://biztoc.com/x/d0b37c77b1909ead",
+      "urlToImage": "https://biztoc.com/cdn/995/og.png",
+      "publishedAt": "2026-07-09T23:04:55Z",
+      "content": "Traders are completely enthralled by the bull market but surging Nasdaq volatility suggests it is time to hedge.\r\nThis story appeared on marketwatch.com, 2026-07-09 22:19:00."
+    }
+  ]
+}

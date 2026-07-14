@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "Tony Jackson",
+      "title": "VIX Drops to 15.89 as Markets Calm Following US-Iran Ceasefire and Strait of Hormuz Reopening",
+      "description": "The VIX fell to 15.89 as the US-Iran peace agreement eased geopolitical tensions, boosting market confidence and reducing volatility. Investors focus on corporate earnings amid improved economic conditions.",
+      "url": "https://www.ibtimes.com.au/vix-falls-us-iran-peace-eases-market-tensions-1870711",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1893186/ftse-100-surges-08-today-oil-eases-markets.jpg",
+      "publishedAt": "2026-06-16T15:25:42Z",
+      "content": "NEW YORK — The VIX, Wall Street's widely followed \"fear gauge,\" fell 0.31 points or 1.91% on Monday to close at 15.89, its lowest level in weeks, as investors embraced the US-Iran peace agreement and… [+6559 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Ibtimes.com.au"
+      },
+      "author": "Tony Jackson",
+      "title": "VIX Plunges 7.86% to 16.29 as US-Iran Peace Deal Triggers Sharp Drop in Market Fear Gauge",
+      "description": "The VIX, Wall Street's fear index, fell sharply as the US-Iran peace agreement eased geopolitical tensions, boosting investor confidence and reducing market volatility.",
+      "url": "https://www.ibtimes.com.au/vix-plummets-us-iran-peace-deal-1870655",
+      "urlToImage": "https://d.ibtimes.com.au/en/full/1893186/ftse-100-surges-08-today-oil-eases-markets.jpg",
+      "publishedAt": "2026-06-15T13:49:57Z",
+      "content": "The VIX, widely known as Wall Street's fear index, tumbled 1.39 points or 7.86% on Monday to close at 16.29, its lowest level in several weeks, as investors embraced the US-Iran peace agreement and t… [+6563 chars]"
+    }
+  ]
+}

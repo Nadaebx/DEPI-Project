@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Ieee.org"
+      },
+      "author": "Tereza Pultarova",
+      "title": "Ground Robots Inherit the Kill Zone",
+      "description": "Borys Drozhak has a vision: a frontline almost free of humans, patrolled by flying drones and ground robots, and continuously monitored by AI-controlled sensor networks. And it’s not a pipe dream. Ukrainian roboticists have made major strides in that directio…",
+      "url": "https://spectrum.ieee.org/ukraine-ground-drones",
+      "urlToImage": "https://spectrum.ieee.org/media-library/image.jpg?id=67114840&width=1200&height=600&coordinates=0%2C312%2C0%2C313",
+      "publishedAt": "2026-07-10T11:00:01Z",
+      "content": "Borys Drozhak has a vision: a frontline almost free of humans, patrolled by flying drones and ground robots, and continuously monitored by AI-controlled sensor networks. And its not a pipe dream. Ukr… [+10443 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The New Republic"
+      },
+      "author": "The Daily Blast With Greg Sargent",
+      "title": "Transcript: Danish Journo’s Viral Trump Moment amid Epic NATO Meltdown",
+      "description": "The following is a lightly edited transcript of the July 9 episode of the Daily Blast podcast. Listen to it here.Greg Sargent: This is The Daily Blast from The New Republic, produced and presented by the DSR Network. I’m your host, Greg Sargent.Donald Trump s…",
+      "url": "https://newrepublic.com/article/212867/transcript-danish-journo-viral-trump-moment-amid-epic-nato-meltdown",
+      "urlToImage": "https://images.newrepublic.com/1bb908a5b04743e79f2f6759a7576cb7f5a7f9bf.jpeg?w=1200&h=630&crop=faces&fit=crop&fm=jpg",
+      "publishedAt": "2026-07-09T11:26:50Z",
+      "content": "Mark Rutte (voiceover):You know, what I always do is acknowledge when praise is due. And I think we should praise Donald Trump for the fact that NATO is so much stronger. Of course it has to do with … [+1113 chars]"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "PRNewswire"
+      },
+      "author": null,
+      "title": "Former Connecticut Attorney General George Jepsen: Paramount-WBD Could Strengthen Hollywood Against Big Tech",
+      "description": "Former Connecticut attorney general George Jepsen shares his thoughts on the merger LOS ANGELES, June 19, 2026 /PRNewswire/ -- The proposed merger between Paramount Skydance and Warner Bros. Discovery deserves serious, evidence-based review. But antitrust enf…",
+      "url": "https://www.prnewswire.com/news-releases/former-connecticut-attorney-general-george-jepsen-paramount-wbd-could-strengthen-hollywood-against-big-tech-302805700.html",
+      "urlToImage": null,
+      "publishedAt": "2026-06-19T22:03:00Z",
+      "content": "Former Connecticut attorney general George Jepsen shares his thoughts on the merger\r\nLOS ANGELES, June 19, 2026 /PRNewswire/ -- The proposed merger between Paramount Skydance and Warner Bros. Discove… [+4749 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Omny.fm"
+      },
+      "author": "Bloomberg",
+      "title": "Daybreak Holiday: Global Technology, Antitrust, Summer Travel",
+      "description": "On this special Juneteenth Holiday edition of Bloomberg Daybreak - hosted by Nathan Hager: - We survey the big tech landscape ahead of Micron Earnings with Mandeep Singh, Bloomberg Intelligence Global Technology Lead and Anurag Rana, Senior Technology Analyst…",
+      "url": "https://omny.fm/shows/bloomberg-daybreak/daybreak-holiday-global-technology-antitrust-summer-travel",
+      "urlToImage": "https://omny.fm/shows/bloomberg-daybreak/daybreak-holiday-global-technology-antitrust-summer-travel/image.jpg?t=1673277911&size=wideShare",
+      "publishedAt": "2026-06-19T09:00:00Z",
+      "content": "On this special Juneteenth Holiday edition of Bloomberg Daybreak - hosted by Nathan Hager:\r\n- We survey the big tech landscape ahead of Micron Earnings with Mandeep Singh, Bloomberg Intelligence Glob… [+405 chars]"
+    }
+  ]
+}

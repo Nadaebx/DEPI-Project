@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "totalResults": 4,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Chris Katje",
+      "title": "Nasdaq 'Cheated and Changed the Laws' to Fit SpaceX in, Famed Investor Jeremy Grantham Says",
+      "description": "The highly anticipated SpaceX IPO was an event to be remembered by investors. The event also saw calls for major stock market indexes to change their inclusi...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-cheated-changed-laws-fit-193113947.html",
+      "urlToImage": "https://s.yimg.com/lo/mysterio/api/DAAA2718CFEE0EC7089D41654F61B186B9566F11693C579992EB92F7D258A86E/subgraphmysterio/resizefill_w1200_h800;quality_80;format_webp/https:%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F64509b9820e5ee3d70fd7d78d5c815d3",
+      "publishedAt": "2026-07-11T19:31:13Z",
+      "content": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\r\nThe highly anticipated SpaceX IPO was an event to be remembered by investors. The event also saw … [+7417 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Raw Story"
+      },
+      "author": "Robert Reich",
+      "title": "Elon Musk devised the world's biggest Ponzi scheme — and forced Americans to buy in",
+      "description": "Friends,This week, on their first day of trading on the Nasdaq-100 stock index, SpaceX’s shares dropped 6.8% to $149.47. That’s above their IPO price of $135, but down from a peak above $200, and below the $150 price where shares began trading on June 12.Spac…",
+      "url": "https://www.rawstory.com/elon-musk-space-x/",
+      "urlToImage": "https://www.rawstory.com/media-library/elon-musk-is-seen-with-a-bruised-eye-that-musk-claimed-he-received-at-the-hands-of-his-son-x-ae-a-12-as-he-attends-a-press-conf.jpg?id=60346360&width=1200&height=600&coordinates=0%2C458%2C0%2C459",
+      "publishedAt": "2026-07-09T14:29:55Z",
+      "content": "Friends,\r\nThis week, on their first day of trading on the Nasdaq-100 stock index, SpaceXs shares dropped 6.8% to $149.47. Thats above their IPO price of $135, but down from a peak above $200, and bel… [+2913 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yale.edu"
+      },
+      "author": "Ben.Mattison",
+      "title": "Leadership Lessons from a Lifetime Investing in Tech",
+      "description": "Leadership Lessons from a Lifetime Investing in TechBen.Mattison\nWed, 07/08/2026 - 13:42\n\n Management in Practice\n <li>\n Anne Glover\n\n\n Chief Executive & Co-Founder, Amadeus Capital Partners\n\r\n\n \r\n\n</li>\n \n \n \n \n\n\n\n\n\n \r\n\n\n\n\r\n\n\n Since its founding, Yale SOM ha…",
+      "url": "https://insights.som.yale.edu/insights/leadership-lessons-from-lifetime-investing-in-tech",
+      "urlToImage": "https://insights.som.yale.edu/sites/default/files/styles/open_graph/public/2026-07/Anne%20Glover.jpg?h=3502831a&itok=9SoP-KDV",
+      "publishedAt": "2026-07-08T17:42:09Z",
+      "content": "Amadeus Capital Partners, the UK-based venture capital firm you co-founded, has been doing deep-tech investing since 1997. Your portfolio has included AI startups since the earliest days. How do you … [+20326 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Anupam Nagar",
+      "title": "Global Market: Momenta Global debuts nearly flat in Hong Kong after $751 million IPO",
+      "description": "Momenta Global shares debuted on the Hong Kong Stock Exchange with a muted reception.  The autonomous-driving software developer raised HK$5.89 billion in its initial public offering.  Investor sentiment remains cautious despite strong cornerstone backing fro…",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-momenta-global-debuts-nearly-flat-in-hong-kong-after-751-million-ipo/articleshow/132256685.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132256685,width-1200,height-630,imgsize-259918,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-07-08T07:31:02Z",
+      "content": "Shares of Chinese autonomous-driving software developer Momenta Global made a muted debut on the Hong Kong Stock Exchange on Wednesday, reflecting cautious investor sentiment despite the company's su… [+3339 chars]"
+    }
+  ]
+}

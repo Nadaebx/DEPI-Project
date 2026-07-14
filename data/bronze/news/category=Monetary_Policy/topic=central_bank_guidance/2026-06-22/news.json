@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Katherine Li,Huileng Tan",
+      "title": "What smart people are saying after Fed chair Kevin Warsh's debut",
+      "description": "New Fed chair Kevin Warsh signaled a sweeping overhaul of the central bank, from forecasts and forward guidance to AI and operations.",
+      "url": "https://www.businessinsider.com/fed-chair-kevin-warsh-first-meeting-business-leaders-economists-reactions-2026-6#article",
+      "urlToImage": "https://i.insider.com/6a3302e7564c774507cd4056?width=1200&format=jpeg",
+      "publishedAt": "2026-06-18T04:39:04Z",
+      "content": "New Fed chair Kevin Warsh is pushing to rethink how the central bank communicates with markets and the public.Tom Williams/CQ-Roll Call, Inc via Getty Images\r\n<ul><li>Kevin Warsh's debut as Fed chair… [+6588 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Reuters",
+      "title": "HDFC Bank to hit dollar bond market under new subsidised scheme: Sources",
+      "description": "HDFC Bank plans to raise at least $500 million via dollar bonds this week, utilizing the central bank's subsidized hedging window. The five-year bond issue, with initial guidance of 5-year U.S. Treasury yield plus 120 basis points, is expected to see strong d…",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/hdfc-bank-to-hit-dollar-bond-market-under-new-subsidised-scheme-sources/articleshow/131760696.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-131760761,width-1200,height-630,imgsize-55196,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-06-16T05:44:31Z",
+      "content": "(What's moving Sensex and Nifty Track latest market news, stock tips, Budget 2025, Share Market on Budget 2025 and expert advice, on ETMarkets. Also, ETMarkets.com is now on Telegram. For fastest new… [+330 chars]"
+    }
+  ]
+}

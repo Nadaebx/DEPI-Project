@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "totalResults": 2,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "PRNewswire"
+      },
+      "author": null,
+      "title": "U.S. stock market climbs the wall of worry as corporate earnings brighten and economy holds firm, RBC Wealth Management suggests",
+      "description": "Mid-Year 2026 Outlook sees the bull market persisting even as fixed income yields test multi-year highs and structural long-term trends accelerate MINNEAPOLIS, June 15, 2026 /PRNewswire/ - Despite a demanding backdrop of geopolitical tension, elevated Treasur…",
+      "url": "https://www.prnewswire.com/news-releases/us-stock-market-climbs-the-wall-of-worry-as-corporate-earnings-brighten-and-economy-holds-firm-rbc-wealth-management-suggests-302800589.html",
+      "urlToImage": "https://mmx.prnewswire.com/media/MS789525/RBC_Wealth_Management_-_U-S--U-S-_stock_market_climbs_the_wall_o.jpg?id=OA2717646&p=facebook",
+      "publishedAt": "2026-06-15T17:13:00Z",
+      "content": "Mid-Year 2026 Outlook sees the bull market persisting even as fixed income yields test multi-year highs and structural long-term trends accelerate\r\nMINNEAPOLIS, June 15, 2026 /PRNewswire/ - Despite a… [+6313 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Autocar"
+      },
+      "author": "Al Suttie",
+      "title": "The best cars ever made in Austria",
+      "description": "Austria is a much more important car maker than many people believe\n\nAustria is not always the first country you think of as an automotive powerhouse. \r\n\n\r\n\nHowever, many well-known car names, from Aston Martin to Volkswagen, have turned to Austria for its ca…",
+      "url": "https://www.autocar.co.uk/car-news/slideshow/best-cars-ever-made-austria",
+      "urlToImage": "https://images.cdn.autocar.co.uk/sites/autocar.co.uk/files/images/car-reviews/first-drives/legacy/new_00-austrian-cars-opener-steyr-puch-pinzgauer_magnasteyr_2.jpg",
+      "publishedAt": "2026-06-15T06:37:08Z",
+      "content": "Austria is not always the first country you think of as an automotive powerhouse. \r\nHowever, many well-known car names, from Aston Martin to Volkswagen, have turned to Austria for its car-building ex… [+2852 chars]"
+    }
+  ]
+}

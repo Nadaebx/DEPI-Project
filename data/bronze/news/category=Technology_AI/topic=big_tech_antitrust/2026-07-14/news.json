@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "totalResults": 1,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "EFF"
+      },
+      "author": "Cory Doctorow",
+      "title": "Google's new remote attestation scheme is every bit as terrible as its old remote attestation scheme",
+      "description": "Google owes its existence to the open web, but today, its technological “innovations” have much to do with locking users into a “walled garden.” The latest of these is “reCAPTCHA Mobile Verification,” an experimental initiative that will let companies block u…",
+      "url": "https://www.eff.org/deeplinks/2026/07/googles-new-remote-attestation-scheme-every-bit-terrible-its-old-remote",
+      "urlToImage": "https://www.eff.org/files/banner_library/mobile-privacy-knight-2_0.png",
+      "publishedAt": "2026-07-09T09:15:49Z",
+      "content": "Google owes its existence to the open web, but today, its technological innovations have much to do with locking users into a walled garden. The latest of these is reCAPTCHA Mobile Verification, an e… [+9878 chars]"
+    }
+  ]
+}

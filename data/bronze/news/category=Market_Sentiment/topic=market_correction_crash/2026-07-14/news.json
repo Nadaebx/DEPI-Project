@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "totalResults": 3,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "finance.yahoo.com",
+      "title": "A Stock Market Correction Could Be Coming. Here's 1 Move All Investors Should Make Right Now",
+      "description": "Could a stock market correction, or even a crash, be coming soon? The answer is an unequivocal yes -- because corrections or crashes happen every few years. They're to be expected.\nGiven that, we should all think about what the best investment move is for us.…",
+      "url": "https://biztoc.com/x/f3172b7142127302",
+      "urlToImage": "https://biztoc.com/cdn/f3172b7142127302_s.webp",
+      "publishedAt": "2026-07-12T15:30:27Z",
+      "content": "Could a stock market correction, or even a crash, be coming soon? The answer is an unequivocal yes -- because corrections or crashes happen every few years. They're to be expected.Given that, we shou… [+147 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yale.edu"
+      },
+      "author": "Ben.Mattison",
+      "title": "Leadership Lessons from a Lifetime Investing in Tech",
+      "description": "Leadership Lessons from a Lifetime Investing in TechBen.Mattison\nWed, 07/08/2026 - 13:42\n\n Management in Practice\n <li>\n Anne Glover\n\n\n Chief Executive & Co-Founder, Amadeus Capital Partners\n\r\n\n \r\n\n</li>\n \n \n \n \n\n\n\n\n\n \r\n\n\n\n\r\n\n\n Since its founding, Yale SOM ha…",
+      "url": "https://insights.som.yale.edu/insights/leadership-lessons-from-lifetime-investing-in-tech",
+      "urlToImage": "https://insights.som.yale.edu/sites/default/files/styles/open_graph/public/2026-07/Anne%20Glover.jpg?h=3502831a&itok=9SoP-KDV",
+      "publishedAt": "2026-07-08T17:42:09Z",
+      "content": "Amadeus Capital Partners, the UK-based venture capital firm you co-founded, has been doing deep-tech investing since 1997. Your portfolio has included AI startups since the earliest days. How do you … [+20326 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Debaroti Adhikary",
+      "title": "Kospi enters bear market! What South Korea’s finance minister said after 20% crash",
+      "description": "South Korea’s Kospi entered bear market territory after falling over 20% from its June peak, dragged down by a sharp selloff in semiconductor giants Samsung Electronics and SK Hynix. Finance Minister Koo Yun-cheol warned that heavy concentration in chip stock…",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/kospi-enters-bear-market-what-south-koreas-finance-minister-said-after-20-crash/articleshow/132257615.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132257941,width-1200,height-630,imgsize-10000,overlay-etmarkets/articleshow.jpg",
+      "publishedAt": "2026-07-08T08:19:30Z",
+      "content": "South Koreas Finance Minister flagged the countrys heavy dependence on semiconductor stocks as the benchmark Kospi entered a bear market after falling 20% from its recent record high.Kospi plunged an… [+3151 chars]"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "status": "ok",
+  "totalResults": 6,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": "finance.yahoo.com",
+      "title": "EC conditionally approves $13.6bn Baker Hughes-Chart deal",
+      "description": "The European Commission (EC) has conditionally approved the proposed $13.6bn acquisition of Chart Industries by Baker Hughes under the EU Merger Regulation.\nThe conditional approval follows the remedies proposed by Baker Hughes to the regulator last month to …",
+      "url": "https://biztoc.com/x/7186438942486650",
+      "urlToImage": "https://biztoc.com/cdn/7186438942486650_s.webp",
+      "publishedAt": "2026-07-13T08:51:17Z",
+      "content": "The European Commission (EC) has conditionally approved the proposed $13.6bn acquisition of Chart Industries by Baker Hughes under the EU Merger Regulation.The conditional approval follows the remedi… [+150 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Reuters",
+      "title": "Oregon drops motion to delay Paramount-Warner Bros deal",
+      "description": "Oregon's attorney general withdrew a motion to delay Paramount's acquisition of Warner Bros. The state cited Paramount's non-compliance with investigative demands and a refusal to cooperate. Paramount stated the merger is lawful and pro-competitive, pleasing …",
+      "url": "https://economictimes.indiatimes.com/news/international/business/oregon-drops-motion-to-delay-paramount-warner-bros-deal/articleshow/132324335.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132324342,width-1200,height-630,imgsize-57612,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-07-11T03:55:18Z",
+      "content": "The Oregon attorney general's office said on Friday it has withdrawn its court motion to delay Paramount's proposed $110 billion acquisition of Warner Bros.\"Paramount made it clear that they weren't … [+1497 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Ratna Bhushan",
+      "title": "Crax maker DFM Foods up for grabs as Advent scouts buyers",
+      "description": "Advent International is negotiating to sell its majority stake in DFM Foods. Several consumer goods companies and private equity firms are in talks for this acquisition. The deal is expected to be finalized by December, according to executives. DFM Foods, mak…",
+      "url": "https://economictimes.indiatimes.com/industry/cons-products/food/advent-looks-to-exit-crax-maker-dfm-foods-itc-marico-britannia-among-suitors/articleshow/132297400.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132297449,width-1200,height-630,imgsize-281368,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-07-10T00:00:00Z",
+      "content": "US private equity firm Advent International has initiated talks with several consumer goods companies and other PE firms to exit DFM Foods, the maker of Crax brand of snacks, by selling its entire 96… [+3650 chars]"
+    },
+    {
+      "source": {
+        "id": "the-next-web",
+        "name": "The Next Web"
+      },
+      "author": "Ana-Maria Stanciuc",
+      "title": "US states could sue next week to block Paramount’s $110bn Warner Bros deal",
+      "description": "A group of US states could sue as soon as next week to block Paramount’s $110 billion acquisition of Warner Bros. Discovery, two people familiar with the matter told Reuters, opening a fresh front against a deal that federal regulators have already waved thro…",
+      "url": "https://thenextweb.com/news/us-states-sue-paramount-warner-bros-deal/",
+      "urlToImage": "https://media.thenextweb.com/2026/06/paramount-warner-bros-merger-doj-cleared.avif",
+      "publishedAt": "2026-07-09T08:05:24Z",
+      "content": "A group of US states could sue as soon as next week to block Paramounts $110 billion acquisition of Warner Bros. Discovery, two people familiar with the matter told Reuters, opening a fresh front aga… [+3739 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Reuters",
+      "title": "US states could sue next week to block Paramount-Warner Bros deal",
+      "description": "Several U.S. states are preparing to sue and block Paramount's acquisition of Warner Bros. Discovery. California is leading the investigation into potential antitrust violations and harm to competition. Actors, writers, and theater owners also oppose the merg…",
+      "url": "https://economictimes.indiatimes.com/news/international/business/us-states-could-sue-next-week-to-block-paramount-warner-bros-deal/articleshow/132276486.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132276486,width-1200,height-630,imgsize-64412,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-07-09T03:49:28Z",
+      "content": "U.S. states concerned that Paramount's $110 billion acquisition of Warner Bros. Discovery will hurt competition could sue to block the deal as soon as next week, two sources familiar with the matter … [+2410 chars]"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "Reuters",
+      "title": "US states could sue next week to block Paramount-Warner Bros deal, sources say",
+      "description": "Several U.S. states are preparing to sue Paramount over its Warner Bros. Discovery acquisition.  California is leading the investigation into potential competition law violations.  This merger faces opposition from Hollywood actors and theater owners fearing …",
+      "url": "https://economictimes.indiatimes.com/news/international/business/us-states-could-sue-next-week-to-block-paramount-warner-bros-deal-sources-say/articleshow/132275128.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-132275320,width-1200,height-630,imgsize-57612,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-07-09T01:52:19Z",
+      "content": "U.S. states concerned that Paramount's $110 billion acquisition of Warner Bros. Discovery will hurt competition could sue to block the deal as soon as next week, two sources familiar with the matter … [+2591 chars]"
+    }
+  ]
+}

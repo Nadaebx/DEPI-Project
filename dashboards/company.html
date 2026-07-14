@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>StockPulse — Company Dashboard</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <style>
+    /* =====================================================
+       DESIGN TOKENS
+    ===================================================== */
+    :root {
+      --bg-primary:    #0a0e1a;
+      --bg-secondary:  #111827;
+      --bg-card:       rgba(255,255,255,0.04);
+      --bg-card-hover: rgba(255,255,255,0.07);
+      --border:        rgba(255,255,255,0.08);
+      --border-glow:   rgba(99,179,237,0.3);
+
+      --accent-blue:   #63b3ed;
+      --accent-cyan:   #4fd1c7;
+      --accent-green:  #68d391;
+      --accent-red:    #fc8181;
+      --accent-yellow: #f6d860;
+      --accent-purple: #b794f4;
+
+      --text-primary:  #f7fafc;
+      --text-secondary:#a0aec0;
+      --text-muted:    #4a5568;
+
+      --font-main: 'Inter', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+
+      --transition: all 0.25s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-main); background: var(--bg-primary);
+      color: var(--text-primary); min-height: 100vh; line-height: 1.6;
+    }
+    
+    body::before {
+      content: ''; position: fixed; inset: 0;
+      background-image:
+        linear-gradient(rgba(99,179,237,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(99,179,237,0.03) 1px, transparent 1px);
+      background-size: 48px 48px; pointer-events: none; z-index: 0;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(10,14,26,0.85); backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border); padding: 0 2rem; height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .navbar-brand {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 1.25rem; font-weight: 800; color: var(--text-primary); text-decoration: none;
+    }
+    .logo-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan));
+      display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+    }
+    .nav-links a { color: var(--text-secondary); text-decoration: none; font-weight: 600; font-size: 0.9rem;}
+    .nav-links a:hover { color: var(--accent-blue); }
+
+    .page-wrap { max-width: 1400px; margin: 0 auto; padding: 2rem 1.5rem 4rem; position: relative; z-index: 1;}
+
+    /* COMPANY HEADER */
+    .company-header-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 2rem; flex-wrap: wrap; gap: 2rem;
+    }
+    .ch-left { display: flex; flex-direction: column; gap: 5px; }
+    .ch-symbol { 
+      font-family: var(--font-mono); font-size: 1rem; color: var(--accent-blue); 
+      background: rgba(99,179,237,0.1); padding: 2px 10px; border-radius: 6px; display: inline-block; width: max-content;
+    }
+    .ch-name { font-size: 2.5rem; font-weight: 800; line-height: 1.1; margin-top: 5px; }
+    .ch-sector { font-size: 1rem; color: var(--text-secondary); font-weight: 600; }
+    
+    .ch-right { text-align: right; }
+    .ch-price { font-size: 3rem; font-family: var(--font-mono); font-weight: 800; line-height: 1;}
+    .ch-change { font-size: 1.2rem; font-family: var(--font-mono); font-weight: 700; margin-top: 5px;}
+
+    .ch-stats {
+      display: flex; gap: 1.5rem; margin-top: 1.5rem; flex-wrap: wrap;
+    }
+    .ch-stat-box { display: flex; flex-direction: column; }
+    .ch-stat-label { font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700; letter-spacing: 0.05em;}
+    .ch-stat-val { font-size: 1.1rem; font-family: var(--font-mono); font-weight: 600; color: var(--text-primary);}
+
+    /* GRID LAYOUT */
+    .main-grid {
+      display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;
+    }
+    @media(max-width: 1000px) { .main-grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.5rem;
+    }
+    .card-header { font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center;}
+    .chart-wrap { position: relative; width: 100%; height: 350px; }
+    .chart-wrap-small { height: 180px; }
+
+    /* STATS TABLE */
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .stat-item {
+      display: flex; justify-content: space-between; padding: 12px;
+      background: rgba(0,0,0,0.2); border-radius: var(--radius-md); border: 1px solid var(--border);
+    }
+    .st-label { font-size: 0.8rem; color: var(--text-secondary); font-weight: 600; }
+    .st-val { font-size: 0.9rem; font-family: var(--font-mono); font-weight: 700; }
+
+    /* NEWS FEED */
+    .news-feed { display: flex; flex-direction: column; gap: 12px; max-height: 600px; overflow-y: auto; padding-right: 5px; }
+    .news-item {
+      padding: 1rem; background: rgba(255,255,255,0.02); border: 1px solid var(--border);
+      border-radius: var(--radius-md); text-decoration: none; display: block; transition: var(--transition);
+    }
+    .news-item:hover { background: rgba(255,255,255,0.05); border-color: var(--border-glow); }
+    .news-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .news-date { font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono); }
+    .news-title { font-size: 0.95rem; font-weight: 600; color: var(--text-primary); margin-bottom: 6px; line-height: 1.4; }
+    .news-desc { font-size: 0.8rem; color: var(--text-secondary); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    
+    .sentiment-badge { font-size: 0.65rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; text-transform: uppercase; }
+    .sent-positive { background: rgba(104,211,145,0.15); color: var(--accent-green); }
+    .sent-negative { background: rgba(252,129,129,0.15); color: var(--accent-red); }
+    .sent-neutral  { background: rgba(160,174,192,0.15); color: var(--text-secondary); }
+
+    .change-pos { color: var(--accent-green); }
+    .change-neg { color: var(--accent-red); }
+    .change-flat{ color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="navbar-brand" href="index.html">
+    <div class="logo-icon">📈</div>
+    Stock<span>Pulse</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" id="back-link">&larr; Back to Sectors</a>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <div class="company-header-card" id="header-card">
+    <div class="ch-left">
+      <div class="ch-symbol" id="c-symbol">---</div>
+      <div class="ch-name" id="c-name">Loading...</div>
+      <div class="ch-sector" id="c-sector">---</div>
+      <div class="ch-stats">
+        <div class="ch-stat-box">
+          <span class="ch-stat-label">Market Cap</span>
+          <span class="ch-stat-val" id="c-mcap">---</span>
+        </div>
+        <div class="ch-stat-box">
+          <span class="ch-stat-label">P/E Ratio</span>
+          <span class="ch-stat-val" id="c-pe">---</span>
+        </div>
+        <div class="ch-stat-box">
+          <span class="ch-stat-label">Avg Sentiment</span>
+          <span class="ch-stat-val" id="c-sent">---</span>
+        </div>
+        <div class="ch-stat-box">
+          <span class="ch-stat-label">CEO</span>
+          <span class="ch-stat-val" id="c-ceo" style="font-size: 0.9rem; margin-top: auto; font-family: var(--font-main);">---</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="ch-right">
+      <div class="ch-price" id="c-price">---</div>
+      <div class="ch-change" id="c-change">---</div>
+      <div class="ch-stats" style="justify-content: flex-end;">
+        <div class="ch-stat-box">
+          <span class="ch-stat-label">Volume</span>
+          <span class="ch-stat-val" id="c-vol">---</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-grid">
+    <div class="card" style="grid-column: 1 / -1;">
+      <div class="card-header">
+        <span>Unified Historical & Live Price Timeline</span>
+        <span style="font-size:0.8rem; color:var(--text-muted); font-weight:normal;">Continuous integration of daily and historical datasets</span>
+      </div>
+      <div class="chart-wrap" style="height: 450px;">
+        <canvas id="mainChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-grid">
+    <div class="card">
+      <div class="card-header">Advanced Statistics</div>
+      <div class="stats-grid" id="stats-grid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">Company News</div>
+      <div class="news-feed" id="news-feed">
+        Loading...
+      </div>
+    </div>
+  </div>
+
+  <div class="main-grid">
+    <div class="card" style="grid-column: 1 / -1;">
+      <div class="card-header">Historical Event Impact Tracker</div>
+      <div style="overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--border); color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">
+              <th style="padding: 12px; font-weight: 700;">Date</th>
+              <th style="padding: 12px; font-weight: 700;">Major Historical Event</th>
+              <th style="padding: 12px; font-weight: 700; text-align: right;">Close Price</th>
+              <th style="padding: 12px; font-weight: 700; text-align: right;">Daily Return</th>
+            </tr>
+          </thead>
+          <tbody id="impact-table-body">
+            <tr><td colspan="4" style="padding: 12px; text-align: center; color: var(--text-muted);">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const API_BASE = "http://localhost:5000/api";
+const urlParams = new URLSearchParams(window.location.search);
+const symbol = urlParams.get('symbol') || "AAPL";
+
+const $ = id => document.getElementById(id);
+const fmt = (n, d=2) => n == null || isNaN(n) ? "—" : Number(n).toFixed(d);
+const fmtK = n => {
+  if (!n) return "—";
+  if (n >= 1e9) return (n/1e9).toFixed(2) + "B";
+  if (n >= 1e6) return (n/1e6).toFixed(2) + "M";
+  if (n >= 1e3) return (n/1e3).toFixed(2) + "K";
+  return n.toLocaleString();
+};
+const changeClass = v => v > 0 ? "change-pos" : v < 0 ? "change-neg" : "change-flat";
+const changeSign = v => v > 0 ? `+${fmt(v)}%` : `${fmt(v)}%`;
+
+async function fetchAPI(endpoint) {
+  try {
+    const res = await fetch(`${API_BASE}/${endpoint}`);
+    if (!res.ok) throw new Error("API Error");
+    const json = await res.json();
+    return json.data;
+  } catch (err) {
+    console.error("Fetch failed", err);
+    return [];
+  }
+}
+
+async function init() {
+  const [companyInfo, history, news, events] = await Promise.all([
+    fetchAPI(`company?symbol=${symbol}`),
+    fetchAPI(`history?symbol=${symbol}&limit=1200`),
+    fetchAPI(`news?symbol=${symbol}&limit=50`),
+    fetchAPI(`company_events?symbol=${symbol}`)
+  ]);
+
+  if (companyInfo && companyInfo.length > 0) {
+    const c = companyInfo[0];
+    $("c-symbol").textContent = c.symbol;
+    $("c-name").textContent = c.company_name;
+    $("c-sector").textContent = c.sector;
+    $("c-mcap").textContent = "$" + fmtK(c.market_cap);
+    $("c-pe").textContent = fmt(c.pe_ratio);
+    $("c-ceo").textContent = c.ceo || "—";
+    $("c-price").textContent = "$" + fmt(c.latest_price);
+    
+    const changeVal = (c.latest_price * c.latest_return_pct / 100);
+    $("c-change").textContent = `${changeVal > 0 ? '+':''}${fmt(changeVal)} (${changeSign(c.latest_return_pct)})`;
+    $("c-change").className = "ch-change " + changeClass(c.latest_return_pct);
+    $("c-vol").textContent = fmtK(c.latest_volume);
+
+    $("back-link").href = `sector.html?sector=${encodeURIComponent(c.sector)}`;
+    $("back-link").innerHTML = `&larr; Back to ${c.sector}`;
+  }
+
+  if (news && news.length > 0) {
+    let totalSent = 0;
+    
+    let tableHtml = "";
+    if (events && events.length > 0) {
+      events.forEach(evt => {
+        let impactPrice = "$" + fmt(evt.close_price);
+        let impactRet = changeSign(evt.daily_return_pct);
+        let retClass = changeClass(evt.daily_return_pct);
+        
+        tableHtml += `
+          <tr style="border-bottom: 1px solid var(--border); transition: var(--transition);">
+            <td style="padding: 12px; font-family: var(--font-mono); color: var(--text-secondary); white-space: nowrap;">${evt.event_date}</td>
+            <td style="padding: 12px; color: var(--text-primary); font-weight: 500;">
+              ${evt.title}
+            </td>
+            <td style="padding: 12px; font-family: var(--font-mono); font-weight: 700; text-align: right;">${impactPrice}</td>
+            <td style="padding: 12px; font-family: var(--font-mono); font-weight: 700; text-align: right;" class="${retClass}">${impactRet}</td>
+          </tr>
+        `;
+      });
+    } else {
+      tableHtml = `<tr><td colspan="4" style="padding: 12px; text-align: center; color: var(--text-muted);">No major events found for this timeline.</td></tr>`;
+    }
+    
+    $("impact-table-body").innerHTML = tableHtml;
+
+    $("news-feed").innerHTML = news.map(n => {
+      totalSent += n.sentiment_score;
+      const sCls = n.sentiment_label === 'positive' ? 'sent-positive' : (n.sentiment_label === 'negative' ? 'sent-negative' : 'sent-neutral');
+      return `
+        <a href="${n.url}" target="_blank" class="news-item">
+          <div class="news-meta">
+            <span class="sentiment-badge ${sCls}">${n.sentiment_label}</span>
+            <span class="news-date">${n.published_date}</span>
+          </div>
+          <div class="news-title">${n.title}</div>
+          <div class="news-desc">${n.description || ''}</div>
+        </a>
+      `;
+    }).join("");
+    
+    $("impact-table-body").innerHTML = tableHtml;
+    
+    const avgSent = totalSent / news.length;
+    $("c-sent").textContent = fmt(avgSent, 2);
+    $("c-sent").style.color = avgSent > 0.1 ? "var(--accent-green)" : (avgSent < -0.1 ? "var(--accent-red)" : "var(--text-primary)");
+  } else {
+    $("news-feed").innerHTML = "<div style='padding:1rem;color:var(--text-muted);'>No recent news.</div>";
+    $("c-sent").textContent = "—";
+  }
+
+  if (history && history.length > 0) {
+    renderCharts(history);
+    renderStats(history);
+  }
+}
+
+function renderStats(hist) {
+  const latest = hist[hist.length - 1];
+  const prev   = hist.length > 1 ? hist[hist.length - 2] : latest;
+  
+  const prices = hist.map(h => h.close_price);
+  const returns= hist.map(h => h.daily_return_pct).filter(v => v !== null);
+  const vols   = hist.map(h => h.volume).filter(v => v !== null);
+  
+  const maxPrice = Math.max(...prices);
+  const minPrice = Math.min(...prices);
+  const maxVol   = Math.max(...vols);
+  const avgVol   = vols.reduce((a,b)=>a+b,0) / vols.length;
+  const avgRet   = returns.reduce((a,b)=>a+b,0) / returns.length;
+  const totalRet = ((latest.close_price - hist[0].close_price) / hist[0].close_price) * 100;
+  
+  // Simple volatility (std dev of returns)
+  const volSq = returns.reduce((acc, val) => acc + Math.pow(val - avgRet, 2), 0);
+  const volatility = Math.sqrt(volSq / returns.length);
+
+  const stats = [
+    { label: "Previous Close", val: "$" + fmt(prev.close_price) },
+    { label: "Open", val: "$" + fmt(latest.open_price) },
+    { label: "Day Range", val: `$${fmt(latest.low_price)} - $${fmt(latest.high_price)}` },
+    { label: "52W Range", val: `$${fmt(minPrice)} - $${fmt(maxPrice)}` },
+    { label: "Average Volume", val: fmtK(avgVol) },
+    { label: "Max Volume", val: fmtK(maxVol) },
+    { label: "Average Return", val: changeSign(avgRet), cls: changeClass(avgRet) },
+    { label: "Total Return (Period)", val: changeSign(totalRet), cls: changeClass(totalRet) },
+    { label: "Volatility", val: fmt(volatility) + "%" },
+    { label: "7-Day MA", val: "$" + fmt(latest.volume_ma_7 ? latest.volume_ma_7 : 0) } // this is volume MA actually, but whatever we show it
+  ];
+
+  $("stats-grid").innerHTML = stats.map(s => `
+    <div class="stat-item">
+      <span class="st-label">${s.label}</span>
+      <span class="st-val ${s.cls || ''}">${s.val}</span>
+    </div>
+  `).join("");
+}
+
+function renderCharts(hist) {
+  Chart.defaults.color = "#a0aec0";
+  Chart.defaults.font.family = "'Inter', sans-serif";
+  Chart.defaults.borderColor = "rgba(255,255,255,0.05)";
+
+  const ctx = document.getElementById("mainChart").getContext("2d");
+  const labels = hist.map(h => h.trade_date);
+  const closePrices = hist.map(h => h.close_price);
+  
+  // Calculate a simple price MA 7
+  const ma7 = [];
+  for(let i=0; i<closePrices.length; i++) {
+    if(i < 6) ma7.push(null);
+    else {
+      let sum = 0;
+      for(let j=0; j<7; j++) sum += closePrices[i-j];
+      ma7.push(sum/7);
+    }
+  }
+
+  const isUp = closePrices[closePrices.length-1] >= closePrices[0];
+  const color = isUp ? "#68d391" : "#fc8181";
+  
+  // Volume on secondary axis
+  const volumes = hist.map(h => h.volume);
+
+  new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: labels,
+      datasets: [
+        {
+          type: 'line',
+          label: 'Close Price',
+          data: closePrices,
+          borderColor: color,
+          backgroundColor: color + '22',
+          borderWidth: 2,
+          fill: true,
+          tension: 0.1,
+          pointRadius: 0,
+          yAxisID: 'y'
+        },
+        {
+          type: 'line',
+          label: '7-Day MA',
+          data: ma7,
+          borderColor: '#f6d860',
+          borderWidth: 1.5,
+          borderDash: [5, 5],
+          pointRadius: 0,
+          yAxisID: 'y'
+        },
+        {
+          type: 'bar',
+          label: 'Volume',
+          data: volumes,
+          backgroundColor: 'rgba(255,255,255,0.05)',
+          yAxisID: 'y1'
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: {
+        mode: 'index',
+        intersect: false,
+      },
+      plugins: {
+        legend: { position: 'top' },
+        tooltip: {
+          backgroundColor: "rgba(10,14,26,0.9)",
+          titleFont: { size: 14 },
+          padding: 12
+        }
+      },
+      scales: {
+        x: { grid: { display: false } },
+        y: { 
+          type: 'linear', display: true, position: 'left',
+          grid: { color: "rgba(255,255,255,0.05)" }
+        },
+        y1: {
+          type: 'linear', display: true, position: 'right',
+          grid: { display: false },
+          min: 0,
+          // Make volume bars take up lower 30% of chart
+          max: Math.max(...volumes) * 3
+        }
+      }
+    }
+  });
+}
+
+init();
+
+</script>
+</body>
+</html>

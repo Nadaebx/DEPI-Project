@@ -1,0 +1,20 @@
+2026-06-22 14:40:38,583 | INFO | === STARTING Company Info Transform ===
+2026-06-22 14:40:38,585 | INFO | Found 16 info.json files
+2026-06-22 14:40:39,003 | INFO | === DONE: 16 companies saved to data\silver\company_info.parquet ===
+2026-06-22 14:40:39,004 | INFO | Companies: ['UPS', 'TSLA', 'KO', 'WMT', 'AMZN', 'PFE', 'JNJ', 'CVX', 'XOM', 'GS', 'BAC', 'JPM', 'GOOGL', 'NVDA', 'MSFT', 'AAPL']
+2026-07-14 11:52:20,736 | INFO | === STARTING Company Info Transform ===
+2026-07-14 11:52:20,739 | INFO | Found 32 info.json files
+2026-07-14 11:52:20,787 | INFO | === DONE: 16 companies saved to data\silver\company_info.parquet ===
+2026-07-14 11:52:20,788 | INFO | Companies: ['UPS', 'TSLA', 'KO', 'WMT', 'AMZN', 'PFE', 'JNJ', 'CVX', 'XOM', 'GS', 'BAC', 'JPM', 'GOOGL', 'NVDA', 'MSFT', 'AAPL']
+2026-07-14 11:54:10,442 | INFO | === STARTING Company Info Transform ===
+2026-07-14 11:54:10,444 | INFO | Found 32 info.json files
+2026-07-14 11:54:10,501 | INFO | === DONE: 16 companies saved to data\silver\company_info.parquet ===
+2026-07-14 11:54:10,501 | INFO | Companies: ['JNJ', 'CVX', 'XOM', 'GS', 'BAC', 'JPM', 'GOOGL', 'NVDA', 'MSFT', 'AAPL', 'UPS', 'TSLA', 'KO', 'WMT', 'AMZN', 'PFE']
+2026-07-14 11:54:44,036 | INFO | === STARTING Company Info Transform ===
+2026-07-14 11:54:44,039 | INFO | Found 32 info.json files
+2026-07-14 11:54:44,072 | INFO | === DONE: 16 companies saved to data\silver\company_info.parquet ===
+2026-07-14 11:54:44,072 | INFO | Companies: ['UPS', 'TSLA', 'KO', 'WMT', 'AMZN', 'PFE', 'JNJ', 'CVX', 'XOM', 'GS', 'BAC', 'JPM', 'GOOGL', 'NVDA', 'MSFT', 'AAPL']
+2026-07-14 12:54:31,287 | INFO | === STARTING Company Info Transform ===
+2026-07-14 12:54:31,290 | INFO | Found 32 info.json files
+2026-07-14 12:54:31,323 | INFO | === DONE: 16 companies saved to data\silver\company_info.parquet ===
+2026-07-14 12:54:31,323 | INFO | Companies: ['UPS', 'TSLA', 'KO', 'WMT', 'AMZN', 'PFE', 'JNJ', 'CVX', 'XOM', 'GS', 'BAC', 'JPM', 'GOOGL', 'NVDA', 'MSFT', 'AAPL']

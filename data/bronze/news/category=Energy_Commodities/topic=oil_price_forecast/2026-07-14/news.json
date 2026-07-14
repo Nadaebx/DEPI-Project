@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "totalResults": 1,
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Rigzone"
+      },
+      "author": "Andreas Exarheas",
+      "title": "USA EIA Reveals Latest Oil Price Forecast",
+      "description": "The U.S. Energy Information Administration revealed its latest oil price forecast for 2026 and 2027 in its July short term energy outlook.",
+      "url": "https://www.rigzone.com/news/usa_eia_reveals_latest_oil_price_forecast-09-jul-2026-184102-article/",
+      "urlToImage": null,
+      "publishedAt": "2026-07-09T14:35:28Z",
+      "content": "The U.S. Energy Information Administration (EIA) revealed its latest oil price forecast for 2026 and 2027 in its July short term energy outlook (STEO), which was released on July 7 and completed its … [+5371 chars]"
+    }
+  ]
+}
